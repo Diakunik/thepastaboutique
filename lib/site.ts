@@ -1,0 +1,309 @@
+export const SITE_URL = "https://thepastaboutique.com";
+export const SITE_NAME = "The Pasta Boutique";
+
+export type CategorySlug = "pasta" | "knives" | "ovens" | "boards" | "care";
+
+export type ArticleMeta = {
+  file: string;
+  slug: string;
+  number: string;
+  category: CategorySlug;
+  extraCategories: CategorySlug[];
+  image: string;
+  imageAlt: string;
+  caption: string;
+  sketch: string;
+  featured?: boolean;
+};
+
+export const CATEGORIES: Record<
+  CategorySlug,
+  {
+    slug: CategorySlug;
+    name: string;
+    nav: string;
+    description: string;
+    sketch: string;
+    sketchAlt: string;
+  }
+> = {
+  pasta: {
+    slug: "pasta",
+    name: "Pasta Machines",
+    nav: "Pasta",
+    description: "Manual rollers, electric extruders, stand-mixer attachments and machine care.",
+    sketch: "/sketches/01-pasta-machine.webp",
+    sketchAlt: "Ink sketch of a hand-crank pasta machine",
+  },
+  knives: {
+    slug: "knives",
+    name: "Cutlery & Knives",
+    nav: "Knives",
+    description: "Chef's knives, knife traditions, cutting boards and knife care.",
+    sketch: "/sketches/04-chef-knife.webp",
+    sketchAlt: "Ink sketch of a chef knife and rosemary",
+  },
+  ovens: {
+    slug: "ovens",
+    name: "Pizza & Home Ovens",
+    nav: "Ovens",
+    description: "Pizza ovens, countertop ovens, built-in ovens and pizza oven care.",
+    sketch: "/sketches/06-pizza-oven-peel.webp",
+    sketchAlt: "Ink sketch of a domed pizza oven and peel",
+  },
+  boards: {
+    slug: "boards",
+    name: "Boards & Pasta Tools",
+    nav: "Boards",
+    description: "Cutting boards, wooden pasta boards (spianatoia) and board care.",
+    sketch: "/sketches/07-cutting-board-mattarello.webp",
+    sketchAlt: "Ink sketch of a wooden board and rolling pin",
+  },
+  care: {
+    slug: "care",
+    name: "Care Guides",
+    nav: "Care Guides",
+    description: "Practical care guides checked against the manufacturers' own manuals.",
+    sketch: "/sketches/05-whetstone-sharpening.webp",
+    sketchAlt: "Ink sketch of a knife on a whetstone",
+  },
+};
+
+export const ARTICLES: ArticleMeta[] = [
+  {
+    file: "01-best-pasta-machines-for-home-cooks.md",
+    slug: "best-pasta-machines-for-home-cooks",
+    number: "01",
+    category: "pasta",
+    extraCategories: [],
+    image: "/images/web/art-01-pasta-machines.jpg",
+    imageAlt: "Fresh pasta sheet passing through the rollers of a manual pasta machine",
+    caption: '"Home Made Pasta" by Nan Palmero, CC BY 2.0, via Wikimedia Commons.',
+    sketch: "/sketches/01-pasta-machine.webp",
+    featured: true,
+  },
+  {
+    file: "02-marcato-atlas-150-vs-imperia.md",
+    slug: "marcato-atlas-150-vs-imperia",
+    number: "02",
+    category: "pasta",
+    extraCategories: [],
+    image: "/images/web/art-02-marcato-vs-imperia.jpg",
+    imageAlt: "Fresh tagliatelle ribbons on a wooden surface in natural window light",
+    caption: "Fresh tagliatelle ribbons on wood. Editorial photograph.",
+    sketch: "/sketches/01-pasta-machine.webp",
+  },
+  {
+    file: "03-best-kitchenaid-pasta-attachments.md",
+    slug: "best-kitchenaid-pasta-attachments",
+    number: "03",
+    category: "pasta",
+    extraCategories: [],
+    image: "/images/web/art-03-kitchenaid-pasta.jpg",
+    imageAlt: "Dough being kneaded in the bowl of a stand mixer",
+    caption: "Dough kneaded in a stand-mixer bowl. Atmospheric image, not a product shot.",
+    sketch: "/sketches/01-pasta-machine.webp",
+    featured: true,
+  },
+  {
+    file: "04-best-kitchen-knives-for-italian-cooking.md",
+    slug: "best-kitchen-knives-for-italian-cooking",
+    number: "04",
+    category: "knives",
+    extraCategories: [],
+    image: "/images/web/art-04-italian-cutlery.jpg",
+    imageAlt: "Chef's knife slicing an onion on a wooden cutting board",
+    caption: "A chef's knife at work on a wooden board. Editorial photograph.",
+    sketch: "/sketches/04-chef-knife.webp",
+    featured: true,
+  },
+  {
+    file: "05-best-japanese-chef-knives.md",
+    slug: "best-japanese-chef-knives",
+    number: "05",
+    category: "knives",
+    extraCategories: [],
+    image: "/images/web/art-05-japanese-knives.jpg",
+    imageAlt: "Hammered santoku knife on a wooden board against a dark stone background",
+    caption: "A Japanese kitchen knife on a wooden board. Editorial photograph.",
+    sketch: "/sketches/04-chef-knife.webp",
+  },
+  {
+    file: "06-german-vs-french-chef-knives.md",
+    slug: "german-vs-french-vs-japanese-chef-knives",
+    number: "06",
+    category: "knives",
+    extraCategories: [],
+    image: "/images/web/art-06-german-french-knives.jpg",
+    imageAlt: "Western chef's knife slicing a tomato on a wooden board",
+    caption: "A western chef's knife in prep. Editorial photograph, not a named brand.",
+    sketch: "/sketches/04-chef-knife.webp",
+  },
+  {
+    file: "07-best-home-pizza-ovens.md",
+    slug: "best-home-pizza-ovens",
+    number: "07",
+    category: "ovens",
+    extraCategories: [],
+    image: "/images/web/art-07-home-pizza-ovens.jpg",
+    imageAlt: "Pizza baking on the stone deck of a traditional oven",
+    caption: "Pizza baking on a stone deck. Editorial photograph.",
+    sketch: "/sketches/06-pizza-oven-peel.webp",
+  },
+  {
+    file: "08-ooni-vs-gozney-pizza-oven.md",
+    slug: "ooni-vs-gozney-pizza-oven",
+    number: "08",
+    category: "ovens",
+    extraCategories: [],
+    image: "/images/web/art-08-ooni-vs-gozney.jpg",
+    imageAlt: "Pizza on a perforated metal peel at the mouth of a flame-lit stone oven",
+    caption: "A pizza at the mouth of a flame-lit stone oven. Editorial photograph, not a specific Ooni or Gozney model.",
+    sketch: "/sketches/06-pizza-oven-peel.webp",
+  },
+  {
+    file: "09-best-countertop-convection-ovens.md",
+    slug: "best-countertop-convection-ovens",
+    number: "09",
+    category: "ovens",
+    extraCategories: [],
+    image: "/images/web/art-09-countertop-oven.jpg",
+    imageAlt: "Countertop toaster oven on a kitchen counter with wooden utensils",
+    caption: '"Oven listrik" by Myeyes.picture, CC BY-SA 4.0, via Wikimedia Commons. Resized to 1600 px.',
+    sketch: "/sketches/08-kitchen-oven.webp",
+  },
+  {
+    file: "10-best-built-in-kitchen-ovens.md",
+    slug: "best-built-in-kitchen-ovens",
+    number: "10",
+    category: "ovens",
+    extraCategories: [],
+    image: "/images/web/art-10-builtin-oven.jpg",
+    imageAlt: "Bread loaf baking on parchment inside an oven",
+    caption: "Bread baking inside an oven. Atmospheric image; the oven exterior is not shown.",
+    sketch: "/sketches/08-kitchen-oven.webp",
+  },
+  {
+    file: "11-best-cutting-boards-for-knives.md",
+    slug: "best-cutting-boards-for-knives",
+    number: "11",
+    category: "boards",
+    extraCategories: ["knives"],
+    image: "/images/web/art-11-cutting-boards.jpg",
+    imageAlt: "End-grain wooden board with a chef's knife, tomatoes and cucumber",
+    caption: "An end-grain wooden board with a chef's knife. Editorial photograph.",
+    sketch: "/sketches/07-cutting-board-mattarello.webp",
+  },
+  {
+    file: "12-best-wooden-pasta-boards-spianatoia.md",
+    slug: "best-wooden-pasta-boards-spianatoia",
+    number: "12",
+    category: "boards",
+    extraCategories: ["pasta"],
+    image: "/images/web/art-12-spianatoia-board.jpg",
+    imageAlt: "Dough on a floured wooden board",
+    caption: "Dough on a floured wooden board. Editorial photograph.",
+    sketch: "/sketches/07-cutting-board-mattarello.webp",
+  },
+  {
+    file: "13-how-to-clean-and-maintain-a-pasta-machine.md",
+    slug: "how-to-clean-and-maintain-a-pasta-machine",
+    number: "13",
+    category: "care",
+    extraCategories: ["pasta"],
+    image: "/images/web/cat-pasta-machines.jpg",
+    imageAlt: "Manual pasta machine rolling a sheet of dough",
+    caption: "A manual pasta machine rolling dough. Editorial photograph.",
+    sketch: "/sketches/01-pasta-machine.webp",
+  },
+  {
+    file: "14-how-to-care-for-and-season-a-wooden-cutting-board.md",
+    slug: "how-to-care-for-and-season-a-wooden-cutting-board",
+    number: "14",
+    category: "care",
+    extraCategories: ["boards"],
+    image: "/images/web/art-11-cutting-boards.jpg",
+    imageAlt: "Wooden cutting board with a chef's knife and fresh vegetables",
+    caption: "A wooden cutting board ready for daily care. Editorial photograph.",
+    sketch: "/sketches/07-cutting-board-mattarello.webp",
+  },
+  {
+    file: "15-how-to-sharpen-and-care-for-japanese-kitchen-knives.md",
+    slug: "how-to-sharpen-and-care-for-japanese-kitchen-knives",
+    number: "15",
+    category: "care",
+    extraCategories: ["knives"],
+    image: "/images/web/art-15-whetstone-sharpening.jpg",
+    imageAlt: "Hands sharpening a kitchen knife on a Japanese water stone",
+    caption: '"Whetstone Knife Sharpening, 2015-(01)" by Didriks, CC BY 2.0, via Wikimedia Commons.',
+    sketch: "/sketches/05-whetstone-sharpening.webp",
+  },
+  {
+    file: "16-how-to-season-and-clean-a-home-pizza-oven.md",
+    slug: "how-to-season-and-clean-a-home-pizza-oven",
+    number: "16",
+    category: "care",
+    extraCategories: ["ovens"],
+    image: "/images/web/art-16-pizza-oven-care.jpg",
+    imageAlt: "Baked pizza on a metal peel in front of a wood-fired oven",
+    caption: "A baked pizza on a peel in front of a wood-fired oven. Editorial photograph, not a specific branded model.",
+    sketch: "/sketches/06-pizza-oven-peel.webp",
+  },
+];
+
+export const STATIC_ROUTES = [
+  "/",
+  "/finder/",
+  "/comparisons/",
+  "/about/",
+  "/editorial-standards/",
+  "/affiliate-disclosure/",
+  "/privacy-policy/",
+  "/cookie-policy/",
+  "/contact/",
+  "/category/pasta/",
+  "/category/knives/",
+  "/category/ovens/",
+  "/category/boards/",
+  "/category/care/",
+  ...ARTICLES.map((article) => `/articles/${article.slug}/`),
+];
+
+export const LEGACY_REDIRECTS: Record<string, string> = {
+  "/pasta-machines/": "/category/pasta/",
+  "/cutlery/": "/category/knives/",
+  "/cookware/": "/category/ovens/",
+  "/pasta-tools/": "/category/boards/",
+  "/ingredients/": "/",
+  "/gifts/": "/about/",
+  "/pasta-machines/best-pasta-machines-for-home-cooks/": "/articles/best-pasta-machines-for-home-cooks/",
+  "/pasta-machines/marcato-atlas-150-vs-imperia/": "/articles/marcato-atlas-150-vs-imperia/",
+  "/pasta-machines/best-kitchenaid-pasta-attachments/": "/articles/best-kitchenaid-pasta-attachments/",
+  "/pasta-machines/how-to-clean-and-maintain-a-pasta-machine/": "/articles/how-to-clean-and-maintain-a-pasta-machine/",
+  "/cutlery/best-kitchen-knives-for-italian-cooking/": "/articles/best-kitchen-knives-for-italian-cooking/",
+  "/cutlery/best-japanese-chef-knives/": "/articles/best-japanese-chef-knives/",
+  "/cutlery/german-vs-french-vs-japanese-chef-knives/": "/articles/german-vs-french-vs-japanese-chef-knives/",
+  "/cutlery/best-cutting-boards-for-knives/": "/articles/best-cutting-boards-for-knives/",
+  "/cutlery/how-to-care-for-and-season-a-wooden-cutting-board/": "/articles/how-to-care-for-and-season-a-wooden-cutting-board/",
+  "/cutlery/how-to-sharpen-and-care-for-japanese-kitchen-knives/": "/articles/how-to-sharpen-and-care-for-japanese-kitchen-knives/",
+  "/cookware/best-home-pizza-ovens/": "/articles/best-home-pizza-ovens/",
+  "/cookware/ooni-vs-gozney-pizza-oven/": "/articles/ooni-vs-gozney-pizza-oven/",
+  "/cookware/best-countertop-convection-ovens/": "/articles/best-countertop-convection-ovens/",
+  "/cookware/best-built-in-kitchen-ovens/": "/articles/best-built-in-kitchen-ovens/",
+  "/cookware/how-to-season-and-clean-a-home-pizza-oven/": "/articles/how-to-season-and-clean-a-home-pizza-oven/",
+  "/pasta-tools/best-wooden-pasta-boards-spianatoia/": "/articles/best-wooden-pasta-boards-spianatoia/",
+};
+
+export function articlePath(slug: string) {
+  return `/articles/${slug}/`;
+}
+
+export function categoryPath(slug: CategorySlug) {
+  return `/category/${slug}/`;
+}
+
+export function articlesInCategory(slug: CategorySlug) {
+  return ARTICLES.filter(
+    (article) => article.category === slug || article.extraCategories.includes(slug),
+  );
+}
