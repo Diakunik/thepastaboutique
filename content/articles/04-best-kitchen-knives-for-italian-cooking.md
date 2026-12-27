@@ -132,7 +132,7 @@ Where the ZWILLING Pro tapers its bolster away, the Classic keeps the traditiona
 **Buy this if** you like the heft and traditional balance of a fully bolstered German chef's knife.
 **Skip this if** you want a dishwasher-safe blade, or prefer a curved bolster.
 
-If you are torn between these two German knives, or curious how they compare with French and Japanese blades, read [German vs French vs Japanese chef's knives](/cutlery/german-vs-french-vs-japanese-chef-knives/) (planned). Our [comparisons hub](/comparisons/) (planned) lists every head-to-head guide.
+If you are torn between these two German knives, read the dedicated [ZWILLING Pro vs Wüsthof Classic](/articles/zwilling-pro-vs-wusthof-classic/) comparison. If you are curious how they compare with French and Japanese blades, read [German vs French vs Japanese chef's knives](/cutlery/german-vs-french-vs-japanese-chef-knives/) (planned). Our [comparisons hub](/comparisons/) (planned) lists every head-to-head guide.
 
 ## Best Value Workhorse: Victorinox Fibrox Chef's Knife Extra Wide, 8 in
 
@@ -169,6 +169,8 @@ Victorinox does not publish the steel grade or Rockwell hardness on this product
 
 **Buy this if** you want a dependable everyday chef's knife with easy upkeep and a lower price.
 **Skip this if** you prefer the weight and feel of a forged blade.
+
+If you are choosing between this Swiss workhorse and a forged German classic, read [Victorinox Fibrox vs Wüsthof Classic](/articles/victorinox-fibrox-vs-wusthof-classic/).
 
 ## Best Italian Artisan Chef's Knife: Coltellerie Berti "Intero" Chef's Knife (896 / 866)
 

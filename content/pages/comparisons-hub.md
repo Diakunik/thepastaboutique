@@ -21,7 +21,7 @@ A comparison is the last step before a purchase. You have narrowed the choice to
 
 Every figure in these guides comes from the manufacturers' own manuals, catalogues and product pages. Where a maker does not publish a specification, we say so rather than fill the gap. Our method is set out in our [Editorial Standards](/editorial-standards/).
 
-> **In short:** The Pasta Boutique comparisons put two products or two traditions side by side and give the verdict first. Three head-to-head guides are written: *Marcato Atlas 150 vs Imperia*, *Ooni vs Gozney* and *German vs French vs Japanese Chef's Knives*. Each one uses official manufacturer specifications, states plainly where a figure is not published, and ends by saying who should buy which option.
+> **In short:** The Pasta Boutique comparisons put two products or two traditions side by side and give the verdict first. Published head-to-heads include *Marcato Atlas 150 vs Imperia*, *Marcato Atlas 150 vs KitchenAid*, *Pasta Board or Pasta Machine*, *Ooni vs Gozney*, *German vs French vs Japanese Chef's Knives*, *ZWILLING Pro vs Wüsthof Classic*, *Victorinox Fibrox vs Wüsthof Classic* and *End Grain vs Edge Grain*. Each one uses official manufacturer specifications, states plainly where a figure is not published, and ends by saying who should buy which option.
 
 *Disclosure: As an Amazon Associate I earn from qualifying purchases. The Pasta Boutique may also earn commissions from other affiliate links at no extra cost to you. See our [Affiliate Disclosure](/affiliate-disclosure/).*
 
@@ -32,6 +32,18 @@ Every figure in these guides comes from the manufacturers' own manuals, catalogu
 <span class="tpb-meta">Pasta Machines · [Read the comparison](/pasta-machines/marcato-atlas-150-vs-imperia/)</span>
 
 The Marcato Atlas 150 Classic offers ten thickness settings and a 1.5 mm *tagliolini* cutter, with room to add more cutters later. The Imperia iPasta La Classica (SP-150) keeps to a simpler six-step dial and comes with a cleaning brush and a cotton storage bag. Choose the Marcato for finer control and filled pasta, the Imperia for classic ribbons and a simpler routine.
+
+### Marcato Atlas 150 vs KitchenAid Pasta Attachment: Which Should You Buy?
+
+<span class="tpb-meta">Pasta Machines · [Read the comparison](/articles/marcato-atlas-150-vs-kitchenaid-pasta-attachment/)</span>
+
+The Marcato Atlas 150 Classic is a standalone hand-crank roller with 10 thickness settings and 150 mm sheets. The KitchenAid KSMPRA 3-Piece Set rolls and cuts through a stand-mixer hub, with 8 settings and 140 mm sheets. Choose the Marcato if you do not own a KitchenAid; choose the KSMPRA if the mixer already sits on your counter and you want both hands free.
+
+### Pasta Board and Mattarello vs Pasta Machine: Which Should You Buy?
+
+<span class="tpb-meta">Pasta Machines · Boards & Pasta Tools · [Read the comparison](/articles/pasta-board-or-pasta-machine/)</span>
+
+A wooden *spianatoia* and beechwood *mattarello* roll wide, unbroken *sfoglia* with a surface that grips sauce. A Marcato Atlas 150 gives numbered thickness settings from the first batch, with a smaller footprint. Choose the board and pin for traditional hand-rolled pasta; choose the machine for speed, repeatable thickness and a tighter kitchen.
 
 ### Ooni vs Gozney: Koda 16 vs Arc, and Which Pizza Oven to Buy
 
@@ -44,6 +56,24 @@ The Ooni Koda 16 weighs 18.2 kg (40.1 lb) and cooks pizzas up to 16 inches. The 
 <span class="tpb-meta">Cutlery & Knives · [Read the comparison](/cutlery/german-vs-french-vs-japanese-chef-knives/)</span>
 
 Between the two forged German classics, the ZWILLING Pro suits cooks who like its curved bolster and pinch grip, while the Wüsthof Classic keeps the traditional full bolster. The guide then sets them beside French chef's knives from Opinel and Sabatier and the Japanese gyuto, and explains which tradition fits which way of cutting.
+
+### ZWILLING Pro vs Wüsthof Classic: Which 8-Inch German Chef's Knife Should You Buy?
+
+<span class="tpb-meta">Cutlery & Knives · [Read the comparison](/articles/zwilling-pro-vs-wusthof-classic/)</span>
+
+Both knives are forged in Solingen at similar hardness. The ZWILLING Pro has a curved bolster for a pinch grip and an open heel for sharpening. The Wüsthof Classic keeps a traditional full bolster, published 58 HRC steel and a 14° factory edge. Your grip decides the choice.
+
+### Victorinox Fibrox vs Wüsthof Classic: Value Workhorse vs Forged German Classic
+
+<span class="tpb-meta">Cutlery & Knives · [Read the comparison](/articles/victorinox-fibrox-vs-wusthof-classic/)</span>
+
+The Victorinox Fibrox 8-inch Extra Wide is a 6.4 oz stamped Swiss workhorse listed as dishwasher safe. The Wüsthof Classic is a forged Solingen blade at 58 HRC with a full bolster and traditional heft. Choose the Fibrox for light weight and easy upkeep; choose the Classic for forged balance and published steel specs.
+
+### End Grain vs Edge Grain Cutting Board: What Changes for Your Knives and Kitchen
+
+<span class="tpb-meta">Boards & Pasta Tools · [Read the comparison](/articles/end-grain-vs-edge-grain-cutting-board/)</span>
+
+End-grain boards turn the wood fibres upright, which is kinder to a fine edge and usually means a thicker, heavier block that needs more frequent oiling. Edge-grain boards are lighter and easier to move, and still protect good steel far better than glass or bamboo. Choose end grain for edge retention and a parked counter block; choose edge grain for a larger, more portable work surface.
 
 ## How to read a comparison
 
@@ -63,12 +93,9 @@ These head-to-heads are planned. They are listed here without links until each g
 ### Pasta machines and pasta tools
 
 - **Manual vs Electric Pasta Machines: Which Is Right for You?** Manual rollers such as the Marcato Atlas 150 and Imperia SP-150 set against electric extruders such as the Philips 7000 Series.
-- **Pasta Machine or Stand-Mixer Attachment?** A dedicated roller compared with the KitchenAid pasta attachments, for cooks who already own a stand mixer.
-- **Pasta Board or Pasta Machine?** The wooden *spianatoia* and *mattarello* set against a roller, for handmade pasta.
 
 ### Cutlery and knives
 
-- **ZWILLING Pro vs Wüsthof Classic.** The two forged German chef's knives on their own, for readers deciding between them.
 - **Gyuto vs German Chef's Knife.** A Japanese gyuto set against a forged German chef's knife, on steel, hardness, weight and care.
 - **Wood vs Soft Japanese Cutting Boards.** End-grain and edge-grain wood boards set against hinoki and Hasegawa boards, on how each treats a knife edge.
 
@@ -96,7 +123,7 @@ A head-to-head comparison sets two products, or two groups of products, side by 
 
 ### Which comparisons does The Pasta Boutique have?
 
-Three head-to-head guides are written: [Marcato Atlas 150 vs Imperia](/pasta-machines/marcato-atlas-150-vs-imperia/), [Ooni vs Gozney](/cookware/ooni-vs-gozney-pizza-oven/) and [German vs French vs Japanese Chef's Knives](/cutlery/german-vs-french-vs-japanese-chef-knives/). More are in preparation, listed above by section.
+Published head-to-head guides include [Marcato Atlas 150 vs Imperia](/articles/marcato-atlas-150-vs-imperia/), [Marcato Atlas 150 vs KitchenAid Pasta Attachment](/articles/marcato-atlas-150-vs-kitchenaid-pasta-attachment/), [Pasta Board and Mattarello vs Pasta Machine](/articles/pasta-board-or-pasta-machine/), [Ooni vs Gozney](/articles/ooni-vs-gozney-pizza-oven/), [German vs French vs Japanese Chef's Knives](/articles/german-vs-french-vs-japanese-chef-knives/), [ZWILLING Pro vs Wüsthof Classic](/articles/zwilling-pro-vs-wusthof-classic/), [Victorinox Fibrox vs Wüsthof Classic](/articles/victorinox-fibrox-vs-wusthof-classic/) and [End Grain vs Edge Grain Cutting Board](/articles/end-grain-vs-edge-grain-cutting-board/). More are in preparation, listed above by section.
 
 ### Are your comparisons based on hands-on tests?
 

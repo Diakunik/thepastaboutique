@@ -49,7 +49,7 @@ Thin, hard Japanese edges add another risk. SharpEdge, the Slovenian retailer th
 
 Wood boards come in two main constructions. In an edge-grain board, the long grain of the wood runs along the surface. In an end-grain board, short blocks are turned so the ends of the fibres face up. Sonder Los Angeles explains the difference on its Alfred board page: end-grain construction means the wood fibres face up, which the maker says keeps blades sharper for longer. The idea is simple: the blade slips between the fibre ends rather than cutting across them.
 
-Edge grain is not a poor choice. A well-kept edge-grain maple or walnut board is far kinder to a knife than any glass or bamboo alternative. John Boos, for example, sells both: edge-grain boards such as its 1" thick 4-Cooks Series, and end-grain blocks such as the CCB Series.
+Edge grain is not a poor choice. A well-kept edge-grain maple or walnut board is far kinder to a knife than any glass or bamboo alternative. John Boos, for example, sells both: edge-grain boards such as its 1" thick 4-Cooks Series, and end-grain blocks such as the CCB Series. For the full construction comparison, including weight, warping and oiling, read [end grain vs edge grain cutting board](/articles/end-grain-vs-edge-grain-cutting-board/).
 
 ### The Japanese alternative: soft synthetic boards
 

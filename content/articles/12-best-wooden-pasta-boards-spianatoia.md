@@ -231,7 +231,7 @@ Finished boards such as the John Boos pastry board, which has an oil finish, and
 
 A *spianatoia* and a *mattarello* are the traditional route to *tagliatelle*, *tortellini* and *ravioli*. A manual pasta machine such as the Marcato Atlas 150 rolls and cuts sheets with less effort, and many home cooks use both: the board for kneading and resting the dough, the machine for rolling and cutting. If you mostly use a machine, a smaller board can be enough for kneading, while hand-rolling calls for the longer boards above.
 
-For choosing a machine, read our guide to the [best pasta machines for home cooks](/pasta-machines/best-pasta-machines-for-home-cooks/) (planned) and our comparison of [Marcato Atlas 150 vs Imperia](/pasta-machines/marcato-atlas-150-vs-imperia/) (planned). Our [comparisons hub](/comparisons/) (planned) gathers every head-to-head guide.
+For the full head-to-head, read [pasta board and mattarello vs pasta machine](/articles/pasta-board-or-pasta-machine/). If you also use a large wooden board for chopping, see [end grain vs edge grain cutting board](/articles/end-grain-vs-edge-grain-cutting-board/). For choosing a machine, read our guide to the [best pasta machines for home cooks](/pasta-machines/best-pasta-machines-for-home-cooks/) (planned) and our comparison of [Marcato Atlas 150 vs Imperia](/pasta-machines/marcato-atlas-150-vs-imperia/) (planned). Our [comparisons hub](/comparisons/) (planned) gathers every head-to-head guide.
 
 ## Final Verdict: Which Pasta Board Should You Buy?
 

@@ -33,6 +33,11 @@ const routes = [
   "/articles/how-to-care-for-and-season-a-wooden-cutting-board/",
   "/articles/how-to-sharpen-and-care-for-japanese-kitchen-knives/",
   "/articles/how-to-season-and-clean-a-home-pizza-oven/",
+  "/articles/marcato-atlas-150-vs-kitchenaid-pasta-attachment/",
+  "/articles/zwilling-pro-vs-wusthof-classic/",
+  "/articles/victorinox-fibrox-vs-wusthof-classic/",
+  "/articles/end-grain-vs-edge-grain-cutting-board/",
+  "/articles/pasta-board-or-pasta-machine/",
 ];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>

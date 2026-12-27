@@ -11,6 +11,8 @@ export type RenderedDoc = {
   title: string;
   titleTag: string;
   description: string;
+  datePublished?: string;
+  dateModified?: string;
   html: string;
   toc: { id: string; text: string }[];
   faqs: FaqItem[];
@@ -59,6 +61,19 @@ function convertAffiliateButtons(markdown: string) {
       const isAmazon = href.includes("amazon.com");
       const safeLabel = (isAmazon ? "Check Price on Amazon" : label).replace(/</g, "&lt;");
       return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${href}" target="_blank" rel="${AMAZON_REL}">${safeLabel}<span class="affiliate-btn-arrow" aria-hidden="true">↗</span></a></p>`;
+    },
+  );
+}
+
+function convertDirectAffiliateLinks(markdown: string) {
+  return markdown.replace(
+    /^[ \t]*- \[([^\]]+)\]\((https:\/\/www\.(?:amazon\.com|awin1\.com)[^)\s]+)\)[ \t]*$/gm,
+    (_m, _label: string, href: string) => {
+      const isAwin = href.includes("awin1.com");
+      const rel = isAwin ? AWIN_REL : "sponsored noopener noreferrer";
+      const text = isAwin ? "Check Price on Tagliapasta" : "Check Price on Amazon";
+      const safeHref = href.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+      return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${safeHref}" target="_blank" rel="${rel}">${text}<span class="affiliate-btn-arrow" aria-hidden="true">↗</span></a></p>`;
     },
   );
 }
@@ -146,11 +161,14 @@ export function loadMarkdownFile(filePath: string): RenderedDoc {
   body = rewriteMarkdownLinks(body);
   const faqs = extractFaqs(body);
   body = convertAffiliateButtons(body);
+  body = convertDirectAffiliateLinks(body);
   const { html, toc } = renderMarkdown(body);
   return {
     title: data.title ?? "The Pasta Boutique",
     titleTag: data.title_tag ?? data.title ?? "The Pasta Boutique",
     description: data.meta_description ?? "",
+    datePublished: data.datePublished,
+    dateModified: data.dateModified,
     html,
     toc,
     faqs,
