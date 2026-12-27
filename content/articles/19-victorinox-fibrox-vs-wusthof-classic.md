@@ -125,7 +125,7 @@ If you know you want a forged German knife but prefer a pinch grip and open heel
 - You prefer substantial forged heft and the classic balance and finger protection of a full bolster.
 - You always hand-wash and dry your knives immediately and want traditional riveted cutlery on your counter.
 
-Compare these blades alongside bread knives, paring knives, and herb mezzalunas in our [best kitchen knives for Italian cooking](/articles/best-kitchen-knives-for-italian-cooking/) guide, filter all knife specs in the [Pasta Boutique Finder](/finder/), or browse every matchup in our [comparisons hub](/comparisons/).
+Compare these blades alongside bread knives, paring knives, and herb mezzalunas in our [best kitchen knives for Italian cooking](/articles/best-kitchen-knives-for-italian-cooking/) guide. If you are choosing between Wüsthof's Classic and Classic Ikon, read [Wüsthof Classic vs Classic Ikon](/articles/wusthof-classic-vs-classic-ikon/). Filter all knife specs in the [Pasta Boutique Finder](/finder/), or browse every matchup in our [comparisons hub](/comparisons/).
 
 ## FAQ
 

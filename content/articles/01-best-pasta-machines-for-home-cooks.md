@@ -247,7 +247,7 @@ As a starting point, Marcato's manual gives a basic recipe for five people: 250 
 
 ## The Kit Around the Machine
 
-A few modest tools make pasta day smoother: a [drying rack](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fpasta-dryers%2F65-beech-wood-pasta-drying-rack-with-double-foldable-shelves.html) for hanging cut ribbons, a [fluted wheel](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fsteel%2F175-rolling-cutter-with-single-stainless-steel-serrated-blade.html) or knife for trimming sheets by hand, and a [bench scraper](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fscrapers%2F335-beech-wood-spatula-for-pasta-cutting-board.html) to lift dough and clear the board. See our guide to [pasta drying racks and cutting tools](/pasta-tools/) (planned). For the *soffritto*, herbs and dough that come before the machine, see our guide to the [best kitchen knives for Italian cooking](/articles/best-kitchen-knives-for-italian-cooking/). A wide, deep pot matters just as much: [pots for cooking fresh pasta](/cookware/) (planned). And if you are shopping for someone else, see our [pasta-making gifts](/gifts/) (planned).
+A few modest tools make pasta day smoother: a [drying rack](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fpasta-dryers%2F65-beech-wood-pasta-drying-rack-with-double-foldable-shelves.html) for hanging cut ribbons, a [fluted wheel](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fsteel%2F175-rolling-cutter-with-single-stainless-steel-serrated-blade.html) or knife for trimming sheets by hand, and a [bench scraper](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fscrapers%2F335-beech-wood-spatula-for-pasta-cutting-board.html) to lift dough and clear the board. See our guide to [pasta drying racks and cutting tools](/articles/best-pasta-cutter-wheel/). For square-edged spaghetti alla chitarra, see the [best chitarra pasta cutter](/articles/best-chitarra-pasta-cutter/). For stamped Ligurian medallions, gnocchi ridges and filled pasta, see the [best corzetti stamp](/articles/best-corzetti-stamp/), [best gnocchi board](/articles/best-gnocchi-board-garganelli/) and [best ravioli mold](/articles/best-ravioli-mold/). For the *soffritto*, herbs and dough that come before the machine, see our guide to the [best kitchen knives for Italian cooking](/articles/best-kitchen-knives-for-italian-cooking/). A wide, deep pot matters just as much: [pots for cooking fresh pasta](/cookware/) (planned). And if you are shopping for someone else, see our [pasta-making gifts](/gifts/) (planned).
 
 ## Final Verdict: Which Pasta Machine Should You Buy?
 
@@ -256,7 +256,7 @@ A few modest tools make pasta day smoother: a [drying rack](https://www.awin1.co
 - **For KitchenAid owners:** the KSMPRA 3-Piece set, which leaves both hands free to handle the sheet.
 - **For extruded shapes with little effort:** the Philips 7000 Series, double-checking the model code and disc count for your country.
 
-If a KitchenAid already sits on your counter, read [Marcato Atlas 150 vs KitchenAid pasta attachment](/articles/marcato-atlas-150-vs-kitchenaid-pasta-attachment/). If you are choosing between a wooden board and a roller, read [pasta board and mattarello vs pasta machine](/articles/pasta-board-or-pasta-machine/). If you would rather answer a few questions than read the whole guide, our [equipment finder](/finder/) (planned) suggests a pasta machine for the way you cook and lets you compare up to three models side by side.
+If a KitchenAid already sits on your counter, read [Marcato Atlas 150 vs KitchenAid pasta attachment](/articles/marcato-atlas-150-vs-kitchenaid-pasta-attachment/). If you are choosing between the Atlas 150 and the wider Atlas 180, read [Marcato Atlas 150 vs Atlas 180](/articles/marcato-atlas-150-vs-atlas-180/). If you are choosing between a wooden board and a roller, read [pasta board and mattarello vs pasta machine](/articles/pasta-board-or-pasta-machine/). If you would rather answer a few questions than read the whole guide, our [equipment finder](/finder/) (planned) suggests a pasta machine for the way you cook and lets you compare up to three models side by side.
 
 ## FAQ
 
@@ -270,7 +270,7 @@ No. A [long wooden rolling pin](https://www.awin1.com/cread.php?awinmid=93695&aw
 
 ### Can I make ravioli with a pasta machine?
 
-Yes. Any manual roller or stand-mixer roller attachment will produce the sheets. You place the filling, fold and seal by hand, or use a [ravioli mould or stamp](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fravioli-molds%2F189-ravioli-mold-for-making-24-square-ravioli-of-47x47-mm-with-square-filling-pocket.html).
+Yes. Any manual roller or stand-mixer roller attachment will produce the sheets. You place the filling, fold and seal by hand, or use a [ravioli mould or stamp](/articles/best-ravioli-mold/).
 
 ### Can you put a pasta machine in the dishwasher?
 

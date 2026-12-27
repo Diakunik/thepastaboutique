@@ -119,7 +119,7 @@ Because both blades sit at 55–58 HRC, pair them with a forgiving wooden surfac
 - You prefer the published 58 HRC X50 Cr MoV 15 steel spec and acute 14° per side factory edge.
 - You want the classic, unchanged Solingen chef's knife balance and silhouette.
 
-Want to see how both knives fit alongside serrated bread knives, paring knives, and herb mezzalunas? Read our guide to the [best kitchen knives for Italian cooking](/articles/best-kitchen-knives-for-italian-cooking/), filter specs in the [Pasta Boutique Finder](/finder/), or explore more head-to-head matchups in our [comparisons hub](/comparisons/).
+Want to see how both knives fit alongside serrated bread knives, paring knives, and herb mezzalunas? Read our guide to the [best kitchen knives for Italian cooking](/articles/best-kitchen-knives-for-italian-cooking/). If you are choosing between Wüsthof's Classic and Classic Ikon, read [Wüsthof Classic vs Classic Ikon](/articles/wusthof-classic-vs-classic-ikon/). Filter specs in the [Pasta Boutique Finder](/finder/), or explore more head-to-head matchups in our [comparisons hub](/comparisons/).
 
 ## FAQ
 

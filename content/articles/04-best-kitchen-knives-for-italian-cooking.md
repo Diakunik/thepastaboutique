@@ -59,7 +59,7 @@ Cutting cured pork into neat strips or cubes (*lardelli*) for carbonara or amatr
 
 ### Fresh pasta cutting
 
-Rolled *sfoglia* usually goes through a pasta machine's cutters, but cutting by hand calls for its own tools: a long knife or fluted wheel (*rotella*) for ribbons, and a stamp or wheel for ravioli. Coltellerie Berti's 2025 catalogue includes a dedicated "Coltello Pasta" (Fresh Pasta Knife) in its "Intero" kitchen line, featuring a 25.1 cm blade, 38.3 cm overall length and a lucite handle. If you cut pasta by hand regularly, it is worth considering alongside the [handmade pasta tools](/pasta-tools/) (planned). If you are still choosing the machine that rolls the sheet, start with our guide to the [best pasta machines for home cooks](/articles/best-pasta-machines-for-home-cooks/).
+Rolled *sfoglia* usually goes through a pasta machine's cutters, but cutting by hand calls for its own tools: a long knife or fluted wheel (*rotella*) for ribbons, and a stamp or wheel for ravioli. Coltellerie Berti's 2025 catalogue includes a dedicated "Coltello Pasta" (Fresh Pasta Knife) in its "Intero" kitchen line, featuring a 25.1 cm blade, 38.3 cm overall length and a lucite handle. If you cut pasta by hand regularly, it is worth considering alongside the [best pasta cutter wheel](/articles/best-pasta-cutter-wheel/). If you are still choosing the machine that rolls the sheet, start with our guide to the [best pasta machines for home cooks](/articles/best-pasta-machines-for-home-cooks/).
 
 ## Best All-Round Chef's Knife: ZWILLING Pro 8-inch / 20 cm Chef's Knife
 
@@ -275,7 +275,7 @@ Crusty Italian loaves call for a long serrated or wavy blade. The Victorinox Swi
 ## Final Verdict: Which Knife Should You Buy?
 
 - **For most home cooks:** the ZWILLING Pro 8-inch chef's knife, a forged, ice-hardened blade with a curved bolster built for the pinch grip.
-- **For a traditional forged alternative:** the Wüsthof Classic 8" chef's knife, with its full bolster and 58 HRC blade.
+- **For a traditional forged alternative:** the Wüsthof Classic 8" chef's knife, with its full bolster and 58 HRC blade. If you want the same Solingen steel with a half bolster and contoured POM handle, read [Wüsthof Classic vs Classic Ikon](/articles/wusthof-classic-vs-classic-ikon/).
 - **For best value:** the Victorinox Fibrox 8 in chef's knife, light, non-forged and dishwasher safe.
 - **For Italian craft:** the Coltellerie Berti "Intero" chef's knife 896, a forged blade from Scarperia.
 - **To round out the roll:** the Victorinox Swiss Classic bread knife, plus the Wüsthof mincing knife if you chop herbs often.

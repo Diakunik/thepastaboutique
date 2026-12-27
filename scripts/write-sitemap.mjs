@@ -38,6 +38,13 @@ const routes = [
   "/articles/victorinox-fibrox-vs-wusthof-classic/",
   "/articles/end-grain-vs-edge-grain-cutting-board/",
   "/articles/pasta-board-or-pasta-machine/",
+  "/articles/best-chitarra-pasta-cutter/",
+  "/articles/best-corzetti-stamp/",
+  "/articles/marcato-atlas-150-vs-atlas-180/",
+  "/articles/best-gnocchi-board-garganelli/",
+  "/articles/wusthof-classic-vs-classic-ikon/",
+  "/articles/best-ravioli-mold/",
+  "/articles/best-pasta-cutter-wheel/",
 ];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>

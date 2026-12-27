@@ -71,6 +71,42 @@ export const BEST_GUIDE_ITEMS: Record<string, string[]> = {
     "John Boos Maple Pastry Prep Board (R-Board Series)",
     "Sonder Los Angeles Highland XL Edge Grain Teak Cutting Board",
   ],
+  "best-chitarra-pasta-cutter": [
+    "Tagliapasta Pasta Guitar 46 x 22 x 9 cm (TP-E2009)",
+    "Tagliapasta Small Pasta Guitar 20 x 38 x 8 cm (TP-297)",
+    "Tagliapasta Beech Rolling Pin (TP-E85/32)",
+    "Marcato Atlas 150 Chitarra Attachment",
+  ],
+  "best-corzetti-stamp": [
+    "Tagliapasta Flower-Shaped Corzetti Stamp (TP-C5101)",
+    "Tagliapasta Lily-Shaped Corzetti Stamp (TP-C5103)",
+    "Tagliapasta Wheat Ear Corzetti Stamp (TP-C5102)",
+    "Tagliapasta Edelweiss Corzetti Stamp (TP-C5104)",
+    "Tagliapasta Heart-Shaped Motif Corzetti Stamp (TP-PC50)",
+  ],
+  "best-gnocchi-board-garganelli": [
+    "Tagliapasta Wooden Board with Counter Stop (TP-E88CF)",
+    "Tagliapasta Standard Beechwood Rigagnocchi (TP-E88)",
+    "Tagliapasta Rigagnocchi with Storage Box (TP-298)",
+    "Tagliapasta Double-Use Cutting & Rigagnocchi Board (TP-PC382 / TP-PC382CF)",
+    "Marcato Rigagnocchi",
+  ],
+  "best-ravioli-mold": [
+    "Tagliapasta 24-Piece Square Ravioli Mold, 47 x 47 mm (TP-E42)",
+    "Tagliapasta 24-Piece Square Ravioli Mold, 40 x 40 mm (TP-E47)",
+    "Tagliapasta 24-Piece Triangular Ravioli Mold, 50 mm (TP-E162)",
+    "Tagliapasta 48-Piece Mini Square Mold, 25 x 25 mm (TP-E45)",
+    "Tagliapasta Round Aluminum Stamp, 48 mm (TP-C2204)",
+    "Tagliapasta Round Brass Stamp, 50 mm (TP-AM/STELLA50)",
+  ],
+  "best-pasta-cutter-wheel": [
+    "Tagliapasta Double Steel Wheel, Smooth + Serrated (TP-326)",
+    "Tagliapasta Single Serrated Steel Wheel (TP-302)",
+    "Tagliapasta Single Smooth Steel Wheel (TP-301)",
+    "Tagliapasta Brass Cut-and-Seal Wheel, 9 mm (TP-164OT)",
+    "Tagliapasta Steel & POM Cut-and-Seal Wheel, 14 mm (TP-332)",
+    "Tagliapasta Single Serrated POM Plastic Wheel, 40 mm (TP-329)",
+  ],
 };
 
 export function organizationJsonLd() {

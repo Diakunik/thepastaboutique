@@ -125,7 +125,7 @@ Both Marcato and KitchenAid forbid washing rollers or cutters in water or a dish
 - You frequently make thin 1.5 mm tagliolini, 2 mm spaghetti, or firm semolina doughs.
 - You have limited counter space or storage and want a compact tool you can clamp or lock onto a KitchenAid in thirty seconds.
 
-Many cooks eventually own both: a spianatoia for kneading and weekend hand-rolled sfoglia, plus a roller for fast weeknight batches. Compare models in the [Pasta Boutique Finder](/finder/) or our [comparisons hub](/comparisons/).
+Many cooks eventually own both: a spianatoia for kneading and weekend hand-rolled sfoglia, plus a roller for fast weeknight batches. After the sheet is rolled, see the [best chitarra pasta cutter](/articles/best-chitarra-pasta-cutter/), [best corzetti stamp](/articles/best-corzetti-stamp/) and [best gnocchi board](/articles/best-gnocchi-board-garganelli/). Compare models in the [Pasta Boutique Finder](/finder/) or our [comparisons hub](/comparisons/).
 
 ## FAQ
 

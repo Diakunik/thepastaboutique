@@ -124,7 +124,7 @@ These two are the classic German comparison, and on paper they are close: both a
 **Buy this if** you like the traditional balance of a fully bolstered German chef's knife.
 **Skip this if** you want a curved bolster or a knife listed as dishwasher safe.
 
-For the dedicated German head-to-head, read [ZWILLING Pro vs Wüsthof Classic](/articles/zwilling-pro-vs-wusthof-classic/). If you are weighing the Classic against a lighter stamped blade, read [Victorinox Fibrox vs Wüsthof Classic](/articles/victorinox-fibrox-vs-wusthof-classic/).
+For the dedicated German head-to-head, read [ZWILLING Pro vs Wüsthof Classic](/articles/zwilling-pro-vs-wusthof-classic/). If you are weighing the Classic against a lighter stamped blade, read [Victorinox Fibrox vs Wüsthof Classic](/articles/victorinox-fibrox-vs-wusthof-classic/). If you are choosing between Wüsthof's two 8-inch Classic chef's knives, read [Wüsthof Classic vs Classic Ikon](/articles/wusthof-classic-vs-classic-ikon/).
 
 **Verdict:** neither knife is better on specifications alone. Choose the ZWILLING Pro if you hold the knife with a pinch grip and want the curved bolster built for it. Choose the Wüsthof Classic if you prefer the traditional full bolster. If you want the lowest-maintenance option, the Pro is listed as dishwasher safe, though ZWILLING still recommends washing it by hand.
 
@@ -301,7 +301,7 @@ For Italian cooking specifically, see our guide to the [best kitchen knives for 
 
 ## Final Verdict
 
-- **ZWILLING Pro vs Wüsthof Classic:** choose the Pro for its curved bolster and pinch grip, or the Classic for its traditional full bolster. Both are forged German chef's knives rated around 58 HRC.
+- **ZWILLING Pro vs Wüsthof Classic:** choose the Pro for its curved bolster and pinch grip, or the Classic for its traditional full bolster. Both are forged German chef's knives rated around 58 HRC. For the Classic against the Classic Ikon, see [Wüsthof Classic vs Classic Ikon](/articles/wusthof-classic-vs-classic-ikon/).
 - **Best light French chef's knife:** the Opinel N°118 Parallèle, at 5.1 oz according to Opinel USA, with X50CrMoV15 steel at 56-57 HRC and a beech handle.
 - **Best full-tang French option:** the Opinel N°218 Intempora, with 12C27M Sandvik steel.
 - **Best traditional Thiers chef's knife:** the K Sabatier Authentique 20 cm or the Lion Sabatier Ideal Steel 20 cm, both forged in the Thiers region.
