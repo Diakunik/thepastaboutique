@@ -256,7 +256,7 @@ A few modest tools make pasta day smoother: a [drying rack](https://www.awin1.co
 - **For KitchenAid owners:** the KSMPRA 3-Piece set, which leaves both hands free to handle the sheet.
 - **For extruded shapes with little effort:** the Philips 7000 Series, double-checking the model code and disc count for your country.
 
-If you would rather answer a few questions than read the whole guide, our [equipment finder](/finder/) (planned) suggests a pasta machine for the way you cook and lets you compare up to three models side by side.
+If a KitchenAid already sits on your counter, read [Marcato Atlas 150 vs KitchenAid pasta attachment](/articles/marcato-atlas-150-vs-kitchenaid-pasta-attachment/). If you are choosing between a wooden board and a roller, read [pasta board and mattarello vs pasta machine](/articles/pasta-board-or-pasta-machine/). If you would rather answer a few questions than read the whole guide, our [equipment finder](/finder/) (planned) suggests a pasta machine for the way you cook and lets you compare up to three models side by side.
 
 ## FAQ
 

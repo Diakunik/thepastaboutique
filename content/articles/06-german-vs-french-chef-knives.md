@@ -124,6 +124,8 @@ These two are the classic German comparison, and on paper they are close: both a
 **Buy this if** you like the traditional balance of a fully bolstered German chef's knife.
 **Skip this if** you want a curved bolster or a knife listed as dishwasher safe.
 
+For the dedicated German head-to-head, read [ZWILLING Pro vs Wüsthof Classic](/articles/zwilling-pro-vs-wusthof-classic/). If you are weighing the Classic against a lighter stamped blade, read [Victorinox Fibrox vs Wüsthof Classic](/articles/victorinox-fibrox-vs-wusthof-classic/).
+
 **Verdict:** neither knife is better on specifications alone. Choose the ZWILLING Pro if you hold the knife with a pinch grip and want the curved bolster built for it. Choose the Wüsthof Classic if you prefer the traditional full bolster. If you want the lowest-maintenance option, the Pro is listed as dishwasher safe, though ZWILLING still recommends washing it by hand.
 
 ## French Chef's Knives: Opinel and Sabatier

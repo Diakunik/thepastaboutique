@@ -41,6 +41,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const category = CATEGORIES[meta.category];
   const url = `${SITE_URL}${articlePath(slug)}`;
   const itemList = itemListJsonLd(slug, doc.title);
+  const datePublished = doc.datePublished ?? DATE_PUBLISHED;
+  const dateModified = doc.dateModified ?? DATE_MODIFIED;
 
   return (
     <PageShell current={categoryPath(meta.category)}>
@@ -52,8 +54,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           description: doc.description,
           image: `${SITE_URL}${meta.image}`,
           mainEntityOfPage: url,
-          datePublished: DATE_PUBLISHED,
-          dateModified: DATE_MODIFIED,
+          datePublished,
+          dateModified,
           author: { "@type": "Person", name: AUTHOR_NAME, url: `${SITE_URL}/about/` },
           publisher: {
             "@type": "Organization",
@@ -88,7 +90,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <p className="article-byline">
                 By <Link href="/about/">{AUTHOR_NAME}</Link>
                 {" · "}
-                Updated <time dateTime={DATE_MODIFIED}>27 December 2026</time>
+                Updated <time dateTime={dateModified}>27 December 2026</time>
                 {" · "}
                 <Link href="/editorial-standards/">Editorial Standards</Link>
               </p>

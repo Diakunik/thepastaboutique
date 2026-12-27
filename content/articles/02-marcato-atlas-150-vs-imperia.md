@@ -193,7 +193,7 @@ Keep it simple:
 - **For classic ribbons and a simpler routine:** the Imperia iPasta La Classica. Six settings handle *fettuccine*, tagliatelle, lasagne and everyday *ravioli* without fuss.
 - **For a gift:** either machine is a sound choice. The Imperia's cotton bag makes it easy to store and present; the Marcato leaves more room to add cutters over time. See our [pasta-making gifts](/gifts/) (planned).
 
-Still weighing manual rollers against electric extruders and stand-mixer attachments? Start with our guide to the [best pasta machines for home cooks](/pasta-machines/best-pasta-machines-for-home-cooks/) (planned). If a KitchenAid already sits on your counter, compare these rollers with the [best KitchenAid pasta attachments](/pasta-machines/best-kitchenaid-pasta-attachments/) (planned). Our other head-to-head guides are collected in the [comparisons hub](/comparisons/) (planned).
+Still weighing manual rollers against electric extruders and stand-mixer attachments? Start with our guide to the [best pasta machines for home cooks](/pasta-machines/best-pasta-machines-for-home-cooks/) (planned). If a KitchenAid already sits on your counter, compare these rollers with the [best KitchenAid pasta attachments](/pasta-machines/best-kitchenaid-pasta-attachments/) (planned) and the dedicated [Marcato Atlas 150 vs KitchenAid pasta attachment](/articles/marcato-atlas-150-vs-kitchenaid-pasta-attachment/) head-to-head. If you are deciding between a roller and a wooden board, read [pasta board and mattarello vs pasta machine](/articles/pasta-board-or-pasta-machine/). Our other head-to-head guides are collected in the [comparisons hub](/comparisons/) (planned).
 
 ## FAQ
 
