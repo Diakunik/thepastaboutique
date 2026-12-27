@@ -59,7 +59,7 @@ Cutting cured pork into neat strips or cubes (*lardelli*) for carbonara or amatr
 
 ### Fresh pasta cutting
 
-Rolled *sfoglia* usually goes through a pasta machine's cutters, but cutting by hand calls for its own tools: a long knife or fluted wheel (*rotella*) for ribbons, and a stamp or wheel for ravioli. Coltellerie Berti's 2025 catalogue includes a dedicated "Coltello Pasta" (Fresh Pasta Knife) in its "Intero" kitchen line, featuring a 25.1 cm blade, 38.3 cm overall length and a lucite handle. If you cut pasta by hand regularly, it is worth considering alongside the [handmade pasta tools](/pasta-tools/) (planned).
+Rolled *sfoglia* usually goes through a pasta machine's cutters, but cutting by hand calls for its own tools: a long knife or fluted wheel (*rotella*) for ribbons, and a stamp or wheel for ravioli. Coltellerie Berti's 2025 catalogue includes a dedicated "Coltello Pasta" (Fresh Pasta Knife) in its "Intero" kitchen line, featuring a 25.1 cm blade, 38.3 cm overall length and a lucite handle. If you cut pasta by hand regularly, it is worth considering alongside the [handmade pasta tools](/pasta-tools/) (planned). If you are still choosing the machine that rolls the sheet, start with our guide to the [best pasta machines for home cooks](/articles/best-pasta-machines-for-home-cooks/).
 
 ## Best All-Round Chef's Knife: ZWILLING Pro 8-inch / 20 cm Chef's Knife
 

@@ -294,7 +294,7 @@ For Italian cooking specifically, see our guide to the [best kitchen knives for 
 
 - **Washing.** Wüsthof says to wash the Classic by hand and towel-dry it immediately. ZWILLING lists the Pro as dishwasher safe but recommends hand washing. K Sabatier does not recommend the dishwasher for its Authentique 20 cm. MIYABI lists the Birchwood SG2 as handwash only.
 - **Boards.** K Sabatier advises using its Authentique 1834 Limited knives on a wood or plastic board to protect the edge. Hard surfaces dull any chef's knife faster. See our guide to the [best cutting boards for knives](/cutlery/best-cutting-boards-for-knives/) (planned).
-- **Sharpening angles.** Wüsthof states a sharpening angle of 14° per side for its standard blades, while a product Q&A on the Classic page says 14.5°. K Sabatier says the edge of its Authentique 1834 Limited series is set at an angle between 18° and 23°. MIYABI states 9.5° to 12° for the Birchwood SG2. These figures are not measured in the same way by every maker, so use each maker's own figure for its own knife.
+- **Sharpening angles.** Wüsthof states a sharpening angle of 14° per side for its standard blades, while a product Q&A on the Classic page says 14.5°. K Sabatier says the edge of its Authentique 1834 Limited series is set at an angle between 18° and 23°. MIYABI states 9.5° to 12° for the Birchwood SG2. These figures are not measured in the same way by every maker, so use each maker's own figure for its own knife. For whetstone grit, honing and daily care, see our [care guide for Japanese kitchen knives](/articles/how-to-sharpen-and-care-for-japanese-kitchen-knives/).
 - **Sharpening service.** Opinel France offers free sharpening for Intempora knives, excluding return postage.
 
 ## Final Verdict

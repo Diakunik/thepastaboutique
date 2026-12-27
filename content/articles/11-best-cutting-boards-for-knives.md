@@ -241,7 +241,7 @@ For Japanese blades that suit this board, see our guide to the [best Japanese ch
 - **Use mild soap.** Sonder Los Angeles warns that harsh soaps with alcohol can strip the wood's natural oils.
 - **Keep it away from heat.** Sonder Los Angeles advises against storing its boards directly next to or on top of the stove.
 
-The Hasegawa is the exception in this guide: as a synthetic board, it is listed as dishwasher safe rather than oiled.
+The Hasegawa is the exception in this guide: as a synthetic board, it is listed as dishwasher safe rather than oiled. For the full routine of washing, oiling and standing a wooden board to dry, see our [care guide for wooden cutting boards](/articles/how-to-care-for-and-season-a-wooden-cutting-board/). If you also roll fresh pasta by hand, our guide to the [best wooden pasta boards (spianatoia)](/articles/best-wooden-pasta-boards-spianatoia/) covers the wider boards used with a *mattarello*.
 
 ## Final Verdict: Which Cutting Board Should You Buy?
 

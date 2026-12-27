@@ -3,9 +3,9 @@ import { notFound } from "next/navigation";
 import PageShell from "@/components/PageShell";
 import JsonLd from "@/components/JsonLd";
 import { loadArticle } from "@/lib/markdown";
-import { categoryBreadcrumb } from "@/lib/schema";
+import { categoryBreadcrumb, categoryCollectionJsonLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
-import { ARTICLES, CATEGORIES, type CategorySlug, articlePath, articlesInCategory, categoryPath } from "@/lib/site";
+import { CATEGORIES, type CategorySlug, articlePath, articlesInCategory, categoryPath } from "@/lib/site";
 
 const SLUGS = Object.keys(CATEGORIES) as CategorySlug[];
 
@@ -31,12 +31,22 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   if (!category) notFound();
   const articles = articlesInCategory(category.slug).map((meta) => {
     const loaded = loadArticle(meta.slug);
-    return { meta, description: loaded?.doc.description ?? "" };
+    return {
+      meta,
+      title: loaded?.doc.title ?? meta.slug,
+      description: loaded?.doc.description ?? "",
+    };
   });
 
   return (
     <PageShell current={categoryPath(category.slug)} newsletter>
       <JsonLd data={categoryBreadcrumb(category.slug)} />
+      <JsonLd
+        data={categoryCollectionJsonLd(
+          category.slug,
+          articles.map(({ meta, title }) => ({ slug: meta.slug, title })),
+        )}
+      />
       <div className="wrap">
         <div className="cat-banner">
           <img src={category.sketch} alt={category.sketchAlt} width={400} height={400} />
@@ -46,13 +56,17 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
             <p className="page-lead">{category.description}</p>
           </div>
         </div>
+        <p
+          className="cat-intro"
+          dangerouslySetInnerHTML={{ __html: categoryIntroHtml(category.intro) }}
+        />
         <div className="archive-grid">
-          {articles.map(({ meta, description }) => (
+          {articles.map(({ meta, title, description }) => (
             <Link key={meta.slug} className="archive-card" href={articlePath(meta.slug)}>
               <img src={meta.image} alt={meta.imageAlt} width={1600} height={1067} />
               <div>
                 <span className="eyebrow">{meta.number}</span>
-                <h2>{ARTICLES.find((item) => item.slug === meta.slug) ? loadTitle(meta.slug) : meta.slug}</h2>
+                <h2>{title}</h2>
                 <p>{description}</p>
               </div>
             </Link>
@@ -63,6 +77,9 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   );
 }
 
-function loadTitle(slug: string) {
-  return loadArticle(slug)?.doc.title ?? slug;
+function categoryIntroHtml(intro: string) {
+  return intro.replace(
+    /\[([^\]]+)\]\((\/[^)]+)\)/g,
+    '<a href="$2">$1</a>',
+  );
 }

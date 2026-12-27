@@ -116,6 +116,32 @@ export function categoryBreadcrumb(slug: CategorySlug) {
   ]);
 }
 
+export function categoryCollectionJsonLd(
+  slug: CategorySlug,
+  articles: { slug: string; title: string }[],
+) {
+  const category = CATEGORIES[slug];
+  const url = `${SITE_URL}${categoryPath(slug)}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: category.name,
+    description: category.description,
+    url,
+    mainEntity: {
+      "@type": "ItemList",
+      name: `${category.name} guides`,
+      numberOfItems: articles.length,
+      itemListElement: articles.map((article, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: `${SITE_URL}${articlePath(article.slug)}`,
+        name: article.title,
+      })),
+    },
+  };
+}
+
 export function itemListJsonLd(slug: string, title: string) {
   const items = BEST_GUIDE_ITEMS[slug];
   if (!items) return null;
