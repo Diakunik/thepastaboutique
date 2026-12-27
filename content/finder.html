@@ -119,6 +119,8 @@
 #tpb-finder .tpb-btn-primary:hover .tpb-btn-arrow, #tpb-finder .tpb-btn-primary:focus-visible .tpb-btn-arrow { transform: translate(2px, -2px); }
 #tpb-finder .tpb-actions { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; margin: 0 0 24px; font-size: 15px; }
 #tpb-finder .tpb-guides { margin: 0 0 8px; font-size: 15px; color: #555555; }
+#tpb-finder .tpb-guide-links { display: flex; flex-direction: column; gap: 2px; width: 100%; }
+#tpb-finder .tpb-guide-links .tpb-guides { margin: 0; }
 #tpb-finder .tpb-cat-care { margin: 0 0 18px; }
 #tpb-finder .tpb-guides a { color: var(--tpb-black); text-underline-offset: 3px; }
 #tpb-finder .tpb-linkbtn { background: none; border: 0; padding: 0; font-size: 15px; font-weight: 600; color: var(--tpb-black); text-decoration: underline; text-underline-offset: 3px; }
@@ -1482,8 +1484,8 @@ var PRODUCTS = [
       "<p class=\"tpb-pick\">" + esc(titleCase(p.pick || "")) + "</p>" +
       (reason ? "<p class=\"tpb-reason\">" + esc(reason) + "</p>" : "") +
       ctaHtml(p) +
-      "<div class=\"tpb-actions\">" + guideHtml(p) +
-      "<button type=\"button\" class=\"tpb-linkbtn\" data-compare=\"" + esc(p.id) + "\">Compare This with Another Model</button></div>" +
+      "<div class=\"tpb-actions\"><div class=\"tpb-guide-links\">" + guideHtml(p) +
+      "</div><button type=\"button\" class=\"tpb-linkbtn\" data-compare=\"" + esc(p.id) + "\">Compare This with Another Model</button></div>" +
       (p.note ? "<p class=\"tpb-avail\"><strong>Availability</strong>" + esc(p.note) + "</p>" : "") +
       verdictHtml(p) + specsHtml(p) +
       "</article>";
