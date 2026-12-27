@@ -108,10 +108,13 @@
 #tpb-finder .tpb-avail strong { display: block; font-weight: 700; color: var(--tpb-black); margin-bottom: 2px; }
 
 #tpb-finder .tpb-ctas { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 12px; }
-#tpb-finder .tpb-btn { display: inline-block; border: 1.5px solid var(--tpb-black); padding: 13px 22px; font-family: var(--tpb-sans); font-size: 15px; font-weight: 700; text-decoration: none; color: var(--tpb-black); background: var(--tpb-white); line-height: 1.2; text-align: center; }
-#tpb-finder .tpb-btn-primary { background: var(--tpb-barolo); border-color: var(--tpb-barolo); color: var(--tpb-white); }
+#tpb-finder .tpb-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--tpb-black); padding: 13px 22px; font-family: var(--tpb-sans); font-size: 15px; font-weight: 600; text-decoration: none; color: var(--tpb-black); background: var(--tpb-white); line-height: 1.2; text-align: center; cursor: pointer; }
+#tpb-finder .tpb-btn-primary { background: var(--tpb-barolo); border-color: var(--tpb-barolo); color: var(--tpb-white); min-height: 52px; padding: 14px 22px; border-radius: 3px !important; letter-spacing: 0.01em; white-space: nowrap; }
 #tpb-finder .tpb-btn:hover { border-color: var(--tpb-barolo); color: var(--tpb-barolo); }
-#tpb-finder .tpb-btn-primary:hover { background: #56161D; border-color: #56161D; color: var(--tpb-white); }
+#tpb-finder .tpb-btn-primary:hover, #tpb-finder .tpb-btn-primary:focus-visible { background: #1c1412; border-color: #1c1412; color: var(--tpb-white); }
+#tpb-finder .tpb-btn-primary:focus-visible { outline: 2px solid var(--tpb-black); outline-offset: 3px; }
+#tpb-finder .tpb-btn-arrow { display: inline-block; line-height: 1; transition: transform 0.15s ease; }
+#tpb-finder .tpb-btn-primary:hover .tpb-btn-arrow, #tpb-finder .tpb-btn-primary:focus-visible .tpb-btn-arrow { transform: translate(2px, -2px); }
 #tpb-finder .tpb-actions { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; margin: 0 0 24px; font-size: 15px; }
 #tpb-finder .tpb-guides { margin: 0; font-size: 15px; color: #555555; }
 #tpb-finder .tpb-guides a { color: var(--tpb-black); text-underline-offset: 3px; }
@@ -157,7 +160,7 @@
 #tpb-finder .tpb-matrix tbody tr { background: var(--tpb-white); }
 #tpb-finder .tpb-matrix tbody tr:nth-child(even) { background: var(--tpb-zebra); }
 #tpb-finder .tpb-matrix td { width: 27%; color: var(--tpb-black); font-size: 14px; }
-#tpb-finder .tpb-row-cta td .tpb-btn { display: block; width: 100%; margin: 0 0 8px; padding: 11px 12px; font-size: 14px; }
+#tpb-finder .tpb-row-cta td .tpb-btn { display: flex; width: 100%; margin: 0 0 8px; padding: 10px 12px; font-size: 13.5px; min-height: 44px; white-space: nowrap; }
 #tpb-finder .tpb-row-cta .tpb-guides { font-size: 14px; }
 #tpb-finder .tpb-na { color: #777777; }
 #tpb-finder .tpb-legend { font-family: var(--tpb-sans); font-size: 13px; color: #555555; margin: 12px 0 0; }
@@ -1421,7 +1424,7 @@ var PRODUCTS = [
 
   function ctaHtml(p) {
     var out = "<div class=\"tpb-ctas\">";
-    if (p.amazon) out += "<a class=\"tpb-btn tpb-btn-primary\" href=\"" + esc(p.amazon) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Check Price on Amazon</a>";
+    if (p.amazon) out += "<a class=\"tpb-btn tpb-btn-primary\" href=\"" + esc(p.amazon) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Check Price on Amazon<span class=\"tpb-btn-arrow\" aria-hidden=\"true\">↗</span></a>";
     if (p.direct && String(p.direct).indexOf("http") === 0) out += "<a class=\"tpb-btn\" href=\"" + esc(p.direct) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">" + esc(directText(p)) + "</a>";
     out += "</div>";
     return out;

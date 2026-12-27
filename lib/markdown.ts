@@ -52,7 +52,7 @@ function convertAffiliateButtons(markdown: string) {
     (_m, label: string, product: string) => {
       const href = amazonAffiliateUrl(product).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
       const safeLabel = label.replace(/</g, "&lt;");
-      return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${href}" target="_blank" rel="${AMAZON_REL}">${safeLabel}</a></p>`;
+      return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${href}" target="_blank" rel="${AMAZON_REL}">${safeLabel}<span class="affiliate-btn-arrow" aria-hidden="true">↗</span></a></p>`;
     },
   );
 }
