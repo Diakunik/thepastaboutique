@@ -301,7 +301,7 @@ Measure your own lasagne dish, including handles, before buying.
 
 ## Countertop Oven or Built-In Oven?
 
-A countertop oven needs no installation. A built-in oven offers a larger cavity and, on some models, higher maximum temperatures and pyrolytic self-cleaning. If you are planning a kitchen renovation, read our guide to the [best built-in kitchen ovens](/cookware/best-built-in-kitchen-ovens/) (planned). For outdoor pizza, see our guide to the [best home pizza ovens](/cookware/) (planned). To compare two or three of these ovens side by side, with US or metric units, use our [equipment finder and comparator](/finder/) (planned).
+A countertop oven needs no installation. A built-in oven offers a larger cavity and, on some models, higher maximum temperatures and pyrolytic self-cleaning. If you are planning a kitchen renovation, read our guide to the [best built-in kitchen ovens](/cookware/best-built-in-kitchen-ovens/) (planned). For indoor pizza on a dedicated deck, or outdoor Neapolitan-style heat, see our guide to the [best home pizza ovens](/articles/best-home-pizza-ovens/). To compare two or three of these ovens side by side, with US or metric units, use our [equipment finder and comparator](/finder/) (planned).
 
 For slicing pizza and prepping vegetables for roasting, see our guide to the [best kitchen knives for Italian cooking](/cutlery/best-kitchen-knives-for-italian-cooking/) (planned).
 

@@ -218,7 +218,7 @@ A cutting board and a pasta board are cared for differently. Wooden cutting boar
 
 Tagliapasta says its boards are already treated for food contact, and that a couple of times a year you can pass a few drops of very pure food-grade vaseline oil over the board with a cloth. That is occasional maintenance, not regular seasoning. Oiling a pasta board heavily and often would fill the surface and change how flour and dough behave on it, so keep oiling light and rare, and follow the maker's advice.
 
-Finished boards such as the John Boos pastry board, which has an oil finish, and the Sonder Highland XL, which is maintained like a cutting board, make sense when the board also serves for chopping or serving.
+Finished boards such as the John Boos pastry board, which has an oil finish, and the Sonder Highland XL, which is maintained like a cutting board, make sense when the board also serves for chopping or serving. For daily washing, oiling and storage, see our [care guide for wooden cutting boards](/articles/how-to-care-for-and-season-a-wooden-cutting-board/). If the same board will also take a knife, our guide to the [best cutting boards for knives](/articles/best-cutting-boards-for-knives/) compares end-grain, hinoki and soft boards.
 
 ## Cleaning a Spianatoia
 

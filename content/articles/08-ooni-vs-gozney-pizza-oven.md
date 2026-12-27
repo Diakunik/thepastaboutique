@@ -167,7 +167,7 @@ Storage differs too. Ooni says the Koda 16 can be left outdoors all year with it
 
 **Buy Gozney if** you want a thicker 20 mm stone, two-layer insulation and a thermometer included, and you are happy with 14-inch pizzas in the Arc or the heavier Arc XL for 16-inch pizzas.
 
-For a broader look at gas, electric and multi-fuel models, read our guide to the [best home pizza ovens](/cookware/best-home-pizza-ovens/) (planned). Our other head-to-head guides are listed in the [comparisons hub](/comparisons/) (planned). For cutting pizza and prepping toppings, see our guide to the [best kitchen knives for Italian cooking](/cutlery/best-kitchen-knives-for-italian-cooking/) (planned).
+For a broader look at gas, electric and multi-fuel models, read our guide to the [best home pizza ovens](/cookware/best-home-pizza-ovens/) (planned). After you choose, our [care guide for seasoning and cleaning a pizza oven](/articles/how-to-season-and-clean-a-home-pizza-oven/) follows the first firing, the stone and outdoor storage. Our other head-to-head guides are listed in the [comparisons hub](/comparisons/) (planned). For cutting pizza and prepping toppings, see our guide to the [best kitchen knives for Italian cooking](/cutlery/best-kitchen-knives-for-italian-cooking/) (planned).
 
 ## FAQ
 

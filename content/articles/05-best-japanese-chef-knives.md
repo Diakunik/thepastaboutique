@@ -279,7 +279,7 @@ The makers' own advice is consistent on the basics.
 
 - **Wash by hand.** MIYABI lists its Birchwood SG2 as handwash only, and Global says handwash only and dry immediately. SharpEdge tells owners not to wash Japanese knives in the dishwasher and not to leave them in the sink.
 - **Use a soft board.** SharpEdge recommends a wooden, plastic or rubber cutting board and warns against glass, ceramics, marble or steel surfaces. Yuzu advises keeping its gyuto away from bones and frozen foods. Our guide to the [best cutting boards for knives](/cutlery/best-cutting-boards-for-knives/) (planned) looks at boards that are kind to an edge.
-- **Sharpen on a whetstone.** SharpEdge recommends sharpening stones, and Yuzu says a dual-sided whetstone will refresh the edge. If a maker publishes an edge angle, use it as your reference: 9.5° to 12° for the MIYABI, 15° for the Global G-2 and the Yuzu gyuto.
+- **Sharpen on a whetstone.** SharpEdge recommends sharpening stones, and Yuzu says a dual-sided whetstone will refresh the edge. If a maker publishes an edge angle, use it as your reference: 9.5° to 12° for the MIYABI, 15° for the Global G-2 and the Yuzu gyuto. Our [care guide for sharpening Japanese kitchen knives](/articles/how-to-sharpen-and-care-for-japanese-kitchen-knives/) walks through grit, angle and honing.
 - **Store blades safely.** SharpEdge suggests a knife holder or a protective sheath (*saya*) for storage.
 - **Do not misuse the edge.** SharpEdge warns against scraping food off the board with the edge and suggests using the spine instead.
 

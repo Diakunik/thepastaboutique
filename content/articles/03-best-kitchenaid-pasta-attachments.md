@@ -220,6 +220,8 @@ The 3-in-1 follows the same routine and is likewise not dishwasher safe, though 
 
 The Gourmet Pasta Press splits its care rules in two. KitchenAid instructs you to clean the housing, cutter and pasta plates by hand only with a soft damp cloth, never immersed and never in the dishwasher. The pasta ring, auger and combo tool can be washed in warm soapy water or placed on the top rack of the dishwasher. Avoid metal tools when clearing dough out of the press.
 
+The same dry-brush routine applies to manual rollers. Our [care guide for cleaning and maintaining a pasta machine](/articles/how-to-clean-and-maintain-a-pasta-machine/) follows the Marcato, Imperia and KitchenAid manuals in more detail.
+
 ## Pros, Cons and Final Verdict
 
 | Attachment | Main strength | Main limit |

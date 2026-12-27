@@ -23,6 +23,7 @@ export const CATEGORIES: Record<
     name: string;
     nav: string;
     description: string;
+    intro: string;
     sketch: string;
     sketchAlt: string;
   }
@@ -32,6 +33,8 @@ export const CATEGORIES: Record<
     name: "Pasta Machines",
     nav: "Pasta",
     description: "Manual rollers, electric extruders, stand-mixer attachments and machine care.",
+    intro:
+      "This section is for the machines that roll and cut fresh pasta at home. We compare manual rollers, electric extruders and stand-mixer attachments on the specifications their makers publish: sheet width, thickness settings, included cutters and the shapes each machine can make. You will also find the head-to-head between the Marcato Atlas 150 and the Imperia, notes on KitchenAid attachments, and the wooden pasta boards used when dough is kneaded and rested by hand. If you already know the pasta you want on the plate, the [Equipment Finder](/finder/) narrows the same models by shape, setup and how much control you want over the sheet.",
     sketch: "/sketches/01-pasta-machine.webp",
     sketchAlt: "Ink sketch of a hand-crank pasta machine",
   },
@@ -40,6 +43,8 @@ export const CATEGORIES: Record<
     name: "Cutlery & Knives",
     nav: "Knives",
     description: "Chef's knives, knife traditions, cutting boards and knife care.",
+    intro:
+      "This section covers the knives used for Italian cooking and pasta prep, from a single chef's knife for the soffritto to a bread knife and a mezzaluna for herbs. The guides compare German, French, Japanese and Italian blades on steel, hardness, weight and the care each maker specifies. Cutting boards sit here as well, because a thin edge lasts only as long as the surface it meets. Once you have a shortlist, the [Equipment Finder](/finder/) lets you compare up to three models side by side on official specifications, in US or European units.",
     sketch: "/sketches/04-chef-knife.webp",
     sketchAlt: "Ink sketch of a chef knife and rosemary",
   },
@@ -48,6 +53,8 @@ export const CATEGORIES: Record<
     name: "Pizza & Home Ovens",
     nav: "Ovens",
     description: "Pizza ovens, countertop ovens, built-in ovens and pizza oven care.",
+    intro:
+      "This section covers pizza ovens and the kitchen ovens that share a home cook's week: outdoor gas and electric pizza ovens, indoor countertop pizza ovens, countertop convection ovens and built-in ovens. Each guide uses official manufacturer figures for heat, capacity, fuel, placement and the pizza or dish a model can take. Indoor pizza and everyday baking often meet on the same counter, so the guides point across those choices where it helps. The [Equipment Finder](/finder/) can put up to three ovens side by side if you already have a shortlist.",
     sketch: "/sketches/06-pizza-oven-peel.webp",
     sketchAlt: "Ink sketch of a domed pizza oven and peel",
   },
@@ -56,6 +63,8 @@ export const CATEGORIES: Record<
     name: "Boards & Pasta Tools",
     nav: "Boards",
     description: "Cutting boards, wooden pasta boards (spianatoia) and board care.",
+    intro:
+      "This section is about the boards that sit under a knife or under a rolling pin. We compare end-grain and edge-grain cutting boards, Japanese hinoki and soft boards for delicate edges, and wooden pasta boards, or spianatoia, used to roll sfoglia by hand. Size, thickness, wood, weight and the maker's care notes decide most of the choice. A pasta board and a cutting board are not the same object, and the guides keep that distinction clear. To compare boards on official specifications, use the [Equipment Finder](/finder/).",
     sketch: "/sketches/07-cutting-board-mattarello.webp",
     sketchAlt: "Ink sketch of a wooden board and rolling pin",
   },
@@ -64,6 +73,8 @@ export const CATEGORIES: Record<
     name: "Care Guides",
     nav: "Care Guides",
     description: "Practical care guides checked against the manufacturers' own manuals.",
+    intro:
+      "This section holds the care guides that keep equipment in use for years: cleaning a pasta machine without water, seasoning and oiling a wooden board, sharpening Japanese kitchen knives, and seasoning and cleaning a home pizza oven. Each guide follows the manufacturers' own manuals rather than generic kitchen advice. They sit beside the buying guides they support, so a reader who has chosen a machine, knife, board or oven can look after it properly. If you are still choosing, start with the [Equipment Finder](/finder/) or the matching buying guide.",
     sketch: "/sketches/05-whetstone-sharpening.webp",
     sketchAlt: "Ink sketch of a knife on a whetstone",
   },
