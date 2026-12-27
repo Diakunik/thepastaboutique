@@ -14,7 +14,7 @@ The static export is written to `out/` for GitHub Pages. Pushes to `main` deploy
 ## Routes
 
 - `/` homepage
-- `/articles/[slug]/` all 21 buying, comparison and care guides
+- `/articles/[slug]/` all 28 buying, comparison and care guides
 - `/category/pasta/`, `/category/knives/`, `/category/ovens/`, `/category/boards/`, `/category/care/`
 - `/finder/`, `/comparisons/`
 - `/about/`, `/editorial-standards/`, `/affiliate-disclosure/`, `/privacy-policy/`, `/cookie-policy/`, `/contact/`

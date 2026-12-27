@@ -30,7 +30,7 @@ status: DRAFT for Nicola's review. Not published.
 
 A pasta machine looks like something you would rinse under the tap. It is not. The rollers of a manual machine such as the Marcato Atlas 150 or the Imperia iPasta La Classica turn on gears and axles hidden inside the side plates, and the KitchenAid roller and cutter attachments work the same way. Water that reaches those parts does not drain away easily, and the makers are clear about the consequences they want you to avoid.
 
-This guide follows the care instructions published by Marcato, Imperia and KitchenAid. It covers the routine after each batch, the cutter combs, first use, lubrication and storage. If you are still choosing a machine, start with our guide to the [best pasta machines for home cooks](/pasta-machines/best-pasta-machines-for-home-cooks/) (planned).
+This guide follows the care instructions published by Marcato, Imperia and KitchenAid. It covers the routine after each batch, the cutter combs, first use, lubrication and storage. If you are still choosing a machine, start with our guide to the [best pasta machines for home cooks](/pasta-machines/best-pasta-machines-for-home-cooks/) (planned). If you are choosing between the Atlas 150 and the Atlas 180, both of which are dry-clean only, read [Marcato Atlas 150 vs Atlas 180](/articles/marcato-atlas-150-vs-atlas-180/).
 
 ## Why You Never Wash a Manual Pasta Roller in Water
 

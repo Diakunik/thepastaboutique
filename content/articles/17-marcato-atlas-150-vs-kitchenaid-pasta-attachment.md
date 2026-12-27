@@ -145,7 +145,7 @@ Storage favours the KSMPRA only if your mixer already stays on the counter. Thre
 - You prefer stainless steel rollers and cutters and want a cleaning brush included in the box.
 - Eight thickness settings and two everyday cuts (6.5 mm fettuccine and 2 mm spaghetti) cover the pasta you actually make.
 
-Still deciding between manual rollers, mixer attachments, and electric extruders? Browse our full [best pasta machines for home cooks](/articles/best-pasta-machines-for-home-cooks/) guide, compare models side by side in the [Pasta Boutique Finder](/finder/), or see every head-to-head in our [comparisons hub](/comparisons/).
+Still deciding between manual rollers, mixer attachments, and electric extruders? Browse our full [best pasta machines for home cooks](/articles/best-pasta-machines-for-home-cooks/) guide, compare the Atlas 150 with the wider Atlas 180 in [Marcato Atlas 150 vs Atlas 180](/articles/marcato-atlas-150-vs-atlas-180/), compare models side by side in the [Pasta Boutique Finder](/finder/), or see every head-to-head in our [comparisons hub](/comparisons/).
 
 ## FAQ
 

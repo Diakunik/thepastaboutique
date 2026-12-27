@@ -29,7 +29,7 @@ status: DRAFT for Nicola's review. Not published.
 
 A good wooden board can last for decades, but wood moves with moisture. It swells when it absorbs water, shrinks as it dries, and warps or cracks when one side dries faster than the other. Almost every care rule from the makers comes back to that single fact.
 
-This guide follows the care instructions published by John Boos, Sonder Los Angeles, HexClad and Tagliapasta. It covers daily cleaning, odours and stains, oiling, repairs, and the difference between a cutting board and an Italian pasta board. If you are still choosing, see our guides to the [best cutting boards for knives](/cutlery/best-cutting-boards-for-knives/) (planned) and the [best wooden pasta boards (spianatoia)](/pasta-tools/best-wooden-pasta-boards-spianatoia/) (planned), and the comparison of [end grain vs edge grain cutting boards](/articles/end-grain-vs-edge-grain-cutting-board/).
+This guide follows the care instructions published by John Boos, Sonder Los Angeles, HexClad and Tagliapasta. It covers daily cleaning, odours and stains, oiling, repairs, and the difference between a cutting board and an Italian pasta board. If you are still choosing, see our guides to the [best cutting boards for knives](/cutlery/best-cutting-boards-for-knives/) (planned) and the [best wooden pasta boards (spianatoia)](/pasta-tools/best-wooden-pasta-boards-spianatoia/) (planned), and the comparison of [end grain vs edge grain cutting boards](/articles/end-grain-vs-edge-grain-cutting-board/). Pear wood corzetti stamps and grooved gnocchi boards need the same dry habits; see the [best corzetti stamp](/articles/best-corzetti-stamp/) and [best gnocchi board](/articles/best-gnocchi-board-garganelli/).
 
 ## Daily Cleaning Without Soaking
 
