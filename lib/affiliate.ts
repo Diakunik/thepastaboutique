@@ -1,6 +1,40 @@
 export const AMAZON_TAG = "pastaboutique-20";
 export const AMAZON_REL = "sponsored nofollow noopener";
 
+export const AWIN_PUBLISHER_ID = "3201822";
+export const AWIN_TAGLIAPASTA_MERCHANT_ID = "93695";
+export const AWIN_REL = "sponsored noopener noreferrer";
+
+/** Verified in-stock Tagliapasta destinations used for Awin deep links. */
+export const TAGLIAPASTA_DESTINATIONS = {
+  board90x50:
+    "https://www.tagliapasta.com/en/birch-wood-boards/390-multilayer-birch-wood-pastry-board-dimensions-90x50-cm.html",
+  board90x59:
+    "https://www.tagliapasta.com/en/birch-wood-boards/399-multilayer-birch-wood-pasta-cutting-board-size-90x59-cm.html",
+  boardPoplar70x50:
+    "https://www.tagliapasta.com/en/poplar-wood-boards/391-poplar-wood-pastry-board-dimensions-70x50x2-cm.html",
+  boardPoplar80x50:
+    "https://www.tagliapasta.com/en/poplar-wood-boards/392-poplar-wood-pastry-board-dimensions-80x50x2-cm.html",
+  boardBirch50x30:
+    "https://www.tagliapasta.com/en/birch-wood-boards/284-cheap-multilayer-birch-wood-pastry-board-dimensions-50x30cm.html",
+  beechScraper:
+    "https://www.tagliapasta.com/en/scrapers/335-beech-wood-spatula-for-pasta-cutting-board.html",
+  rollingPin100:
+    "https://www.tagliapasta.com/en/long-rolling-pins-longer-than-80cm/7-professional-rolling-pin-in-beech-tree-wood-for-fresh-homemade-pasta-100-cm.html",
+  dryingRack:
+    "https://www.tagliapasta.com/en/pasta-dryers/65-beech-wood-pasta-drying-rack-with-double-foldable-shelves.html",
+  flutedWheel:
+    "https://www.tagliapasta.com/en/steel/175-rolling-cutter-with-single-stainless-steel-serrated-blade.html",
+  ravioliMold:
+    "https://www.tagliapasta.com/en/ravioli-molds/189-ravioli-mold-for-making-24-square-ravioli-of-47x47-mm-with-square-filling-pocket.html",
+} as const;
+
+const TAGLIAPASTA_CTA_PLACEHOLDERS: Record<string, string> = {
+  "Tagliapasta: Multilayer Birch Wood Pastry Board 90 x 50 cm": TAGLIAPASTA_DESTINATIONS.board90x50,
+  "Tagliapasta: Multilayer Birch Wood Pasta Cutting Board 90 x 59 cm": TAGLIAPASTA_DESTINATIONS.board90x59,
+  "Tagliapasta: Poplar Wood Pastry Board 70 x 50 cm": TAGLIAPASTA_DESTINATIONS.boardPoplar70x50,
+};
+
 /** Verified ASINs only. Leave empty until an exact ASIN is recorded in product data. */
 export const VERIFIED_ASINS: Record<string, string> = {};
 
@@ -69,4 +103,18 @@ export function amazonAffiliateUrl(placeholderOrQuery: string): string {
 
 export function isAmazonAffiliateHref(href: string): boolean {
   return href.includes("amazon.com") && href.includes(`tag=${AMAZON_TAG}`);
+}
+
+export function awinDeepLink(destinationUrl: string): string {
+  return `https://www.awin1.com/cread.php?awinmid=${AWIN_TAGLIAPASTA_MERCHANT_ID}&awinaffid=${AWIN_PUBLISHER_ID}&ued=${encodeURIComponent(destinationUrl)}`;
+}
+
+export function tagliapastaAffiliateUrl(placeholderOrProduct: string): string | null {
+  const key = placeholderOrProduct
+    .trim()
+    .replace(/^\[AFFILIATE_LINK:\s*/i, "")
+    .replace(/\]$/, "")
+    .trim();
+  const destination = TAGLIAPASTA_CTA_PLACEHOLDERS[key];
+  return destination ? awinDeepLink(destination) : null;
 }

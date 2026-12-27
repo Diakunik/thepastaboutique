@@ -2,7 +2,9 @@
   The Pasta Boutique: Equipment Finder and Side-by-Side Comparator
   Paste this whole file into a WordPress "Custom HTML" block on a dedicated page (planned slug: /finder/).
   Amazon buttons use US search URLs with tag=pastaboutique-20. No ASINs are stored in this file.
-  Keep rel="sponsored nofollow noopener" on affiliate links.
+  Tagliapasta board CTAs use Awin deep links (publisher 3201822, merchant 93695).
+  Keep rel="sponsored nofollow noopener" on Amazon affiliate links.
+  Keep rel="sponsored noopener noreferrer" on Tagliapasta Awin affiliate links.
   Internal guide links use the planned article slugs; they work once the articles are published at those URLs.
   Status: DRAFT for Nicola's review. Not published.
 -->
@@ -1101,7 +1103,7 @@ var PRODUCTS = [
   pick:"Best classic spianatoia", guides:[A.careBoard], guide:A.spian,
   why:"A classic Italian spianatoia in multilayer birch with a wooden stop bar, for most home pasta makers.",
   skip:"You need extra width for large sheets of sfoglia: the 90 x 59 cm board is wider.",
-  amazon:"https://www.amazon.com/s?k=Tagliapasta%20Multilayer%20Birch%20Wood%20Pastry%20Board%2090%20x%2050%20cm&tag=pastaboutique-20", direct:"[AFFILIATE_LINK: Tagliapasta: Multilayer Birch Wood Pastry Board 90 x 50 cm]", directLabel:"Buy from Tagliapasta",
+  amazon:"", direct:"https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fbirch-wood-boards%2F390-multilayer-birch-wood-pastry-board-dimensions-90x50-cm.html", directLabel:"Check Price on Tagliapasta",
   specs:[
     ["Model code","TP-E2011/90"],
     {k:"Size", us:"35.4 x 19.7 x 0.5 in †", eu:"90 x 50 x 1.2 cm"},
@@ -1116,7 +1118,7 @@ var PRODUCTS = [
   pick:"Best wide birch board", guides:[A.careBoard], guide:A.spian,
   why:"The wide birch board for large sheets of sfoglia, with a stop bar and a handle.",
   skip:"You have limited counter space.",
-  amazon:"https://www.amazon.com/s?k=Tagliapasta%20Multilayer%20Birch%20Wood%20Pasta%20Cutting%20Board%2090%20x%2059%20cm&tag=pastaboutique-20", direct:"[AFFILIATE_LINK: Tagliapasta: Multilayer Birch Wood Pasta Cutting Board 90 x 59 cm]", directLabel:"Buy from Tagliapasta",
+  amazon:"", direct:"https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fbirch-wood-boards%2F399-multilayer-birch-wood-pasta-cutting-board-size-90x59-cm.html", directLabel:"Check Price on Tagliapasta",
   specs:[
     ["Model code","TP-PC119"],
     {k:"Size", us:"35.4 x 23.2 x 0.5 in †", eu:"90 x 59 x 1.2 cm"},
@@ -1130,7 +1132,7 @@ var PRODUCTS = [
   pick:"Best solid poplar board", guides:[A.careBoard], guide:A.spian,
   why:"A thicker solid poplar board, 2 cm thick, with a stop bar covering the entire length.",
   skip:"You want the 90 cm length of the birch boards.",
-  amazon:"https://www.amazon.com/s?k=Tagliapasta%20Poplar%20Wood%20Pastry%20Board%2070%20x%2050%20cm&tag=pastaboutique-20", direct:"[AFFILIATE_LINK: Tagliapasta: Poplar Wood Pastry Board 70 x 50 cm]", directLabel:"Buy from Tagliapasta",
+  amazon:"", direct:"https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fpoplar-wood-boards%2F391-poplar-wood-pastry-board-dimensions-70x50x2-cm.html", directLabel:"Check Price on Tagliapasta",
   specs:[
     ["Model code","TP-D/TPS70"],
     {k:"Size", us:"27.6 x 19.7 x 0.8 in †", eu:"70 x 50 x 2 cm"},
@@ -1425,7 +1427,14 @@ var PRODUCTS = [
   function ctaHtml(p) {
     var out = "<div class=\"tpb-ctas\">";
     if (p.amazon) out += "<a class=\"tpb-btn tpb-btn-primary\" href=\"" + esc(p.amazon) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Check Price on Amazon<span class=\"tpb-btn-arrow\" aria-hidden=\"true\">↗</span></a>";
-    if (p.direct && String(p.direct).indexOf("http") === 0) out += "<a class=\"tpb-btn\" href=\"" + esc(p.direct) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">" + esc(directText(p)) + "</a>";
+    if (p.direct && String(p.direct).indexOf("http") === 0) {
+      var isAwin = String(p.direct).indexOf("https://www.awin1.com/cread.php") === 0;
+      if (isAwin && !p.amazon) {
+        out += "<a class=\"tpb-btn tpb-btn-primary\" href=\"" + esc(p.direct) + "\" target=\"_blank\" rel=\"sponsored noopener noreferrer\">Check Price on Tagliapasta<span class=\"tpb-btn-arrow\" aria-hidden=\"true\">↗</span></a>";
+      } else {
+        out += "<a class=\"tpb-btn\" href=\"" + esc(p.direct) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">" + esc(directText(p)) + "</a>";
+      }
+    }
     out += "</div>";
     return out;
   }
