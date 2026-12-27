@@ -51,8 +51,9 @@ function convertAffiliateButtons(markdown: string) {
     /\[([^\]]+)\]\(#\)\s*\[AFFILIATE_LINK:\s*([^\]]+)\]/g,
     (_m, label: string, product: string) => {
       const href = amazonAffiliateUrl(product).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
-      const safeLabel = label.replace(/</g, "&lt;");
-      return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${href}" target="_blank" rel="${AMAZON_REL}"><svg class="affiliate-btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 8.5h11l-.8 11.2H7.3L6.5 8.5z"/><path d="M9 8.5V7.2a3 3 0 0 1 6 0v1.3"/></svg>${safeLabel}<span class="affiliate-btn-arrow" aria-hidden="true">↗</span></a></p>`;
+      const isAmazon = href.includes("amazon.com");
+      const safeLabel = (isAmazon ? "Check Price on Amazon" : label).replace(/</g, "&lt;");
+      return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${href}" target="_blank" rel="${AMAZON_REL}">${safeLabel}<span class="affiliate-btn-arrow" aria-hidden="true">↗</span></a></p>`;
     },
   );
 }

@@ -313,12 +313,6 @@ a.cat-row:hover .cat-name { color: var(--barolo); }
   white-space: nowrap;
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
-.affiliate-btn-icon {
-  display: block;
-  width: 16px;
-  height: 16px;
-  flex: 0 0 auto;
-}
 .affiliate-btn-arrow {
   display: inline-block;
   line-height: 1;
@@ -344,11 +338,6 @@ a.cat-row:hover .cat-name { color: var(--barolo); }
   padding: 10px 14px;
   font-size: 14px;
   gap: 8px;
-}
-.prose td .affiliate-btn-icon,
-.table-wrap .affiliate-btn-icon {
-  width: 14px;
-  height: 14px;
 }
 .related { border-top: 1px solid var(--black); padding: 28px 0 8px; margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; }
 
