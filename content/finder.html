@@ -113,6 +113,7 @@
 #tpb-finder .tpb-btn:hover { border-color: var(--tpb-barolo); color: var(--tpb-barolo); }
 #tpb-finder .tpb-btn-primary:hover, #tpb-finder .tpb-btn-primary:focus-visible { background: #1c1412; border-color: #1c1412; color: var(--tpb-white); }
 #tpb-finder .tpb-btn-primary:focus-visible { outline: 2px solid var(--tpb-black); outline-offset: 3px; }
+#tpb-finder .tpb-btn-icon { display: block; width: 16px; height: 16px; flex: 0 0 auto; }
 #tpb-finder .tpb-btn-arrow { display: inline-block; line-height: 1; transition: transform 0.15s ease; }
 #tpb-finder .tpb-btn-primary:hover .tpb-btn-arrow, #tpb-finder .tpb-btn-primary:focus-visible .tpb-btn-arrow { transform: translate(2px, -2px); }
 #tpb-finder .tpb-actions { display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline; margin: 0 0 24px; font-size: 15px; }
@@ -161,6 +162,7 @@
 #tpb-finder .tpb-matrix tbody tr:nth-child(even) { background: var(--tpb-zebra); }
 #tpb-finder .tpb-matrix td { width: 27%; color: var(--tpb-black); font-size: 14px; }
 #tpb-finder .tpb-row-cta td .tpb-btn { display: flex; width: 100%; margin: 0 0 8px; padding: 10px 12px; font-size: 13.5px; min-height: 44px; white-space: nowrap; }
+#tpb-finder .tpb-row-cta .tpb-btn-icon { width: 14px; height: 14px; }
 #tpb-finder .tpb-row-cta .tpb-guides { font-size: 14px; }
 #tpb-finder .tpb-na { color: #777777; }
 #tpb-finder .tpb-legend { font-family: var(--tpb-sans); font-size: 13px; color: #555555; margin: 12px 0 0; }
@@ -1424,7 +1426,7 @@ var PRODUCTS = [
 
   function ctaHtml(p) {
     var out = "<div class=\"tpb-ctas\">";
-    if (p.amazon) out += "<a class=\"tpb-btn tpb-btn-primary\" href=\"" + esc(p.amazon) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">Check Price on Amazon<span class=\"tpb-btn-arrow\" aria-hidden=\"true\">↗</span></a>";
+    if (p.amazon) out += "<a class=\"tpb-btn tpb-btn-primary\" href=\"" + esc(p.amazon) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\"><svg class=\"tpb-btn-icon\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6.5 8.5h11l-.8 11.2H7.3L6.5 8.5z\"/><path d=\"M9 8.5V7.2a3 3 0 0 1 6 0v1.3\"/></svg>Check Price on Amazon<span class=\"tpb-btn-arrow\" aria-hidden=\"true\">↗</span></a>";
     if (p.direct && String(p.direct).indexOf("http") === 0) out += "<a class=\"tpb-btn\" href=\"" + esc(p.direct) + "\" target=\"_blank\" rel=\"sponsored nofollow noopener\">" + esc(directText(p)) + "</a>";
     out += "</div>";
     return out;
