@@ -1,7 +1,7 @@
 ---
 title: "Editorial Standards"
 slug: /editorial-standards/
-title_tag: "Editorial Standards | The Pasta Boutique"
+title_tag: "Editorial Standards"
 meta_description: "How The Pasta Boutique researches, compares and updates its pasta machine and kitchenware guides, and how we keep recommendations independent."
 language: en
 status: DRAFT for Nicola's review. Not published.

@@ -1,8 +1,8 @@
 ---
 title: "Best Countertop Convection Ovens for Baking, Roasting and Small Kitchens"
 slug: /cookware/best-countertop-convection-ovens/
-title_tag: "Best Countertop Convection Oven: Breville, Ninja, SMEG & More"
-meta_description: "The best countertop convection ovens, compared: Breville and Sage Smart Oven Air Fryer Pro, Ninja Foodi and Prestige, De'Longhi and SMEG COF01, with official specs."
+title_tag: "Best Countertop Convection Ovens: Breville, Ninja & SMEG"
+meta_description: "Best countertop convection ovens: Breville and Sage Smart Oven Air Fryer, Ninja Foodi and Prestige, De'Longhi and SMEG COF01, with official specs."
 primary_keyword: best countertop convection oven
 secondary_keywords: best countertop oven, countertop convection oven, countertop oven for baking
 language: en
@@ -21,7 +21,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **What is the best countertop convection oven?**
 
-> For most home cooks, the best countertop convection oven is a large model that fits a 9 x 13 inch (23 x 33 cm) baking dish, such as the Breville Smart Oven Air Fryer Pro (BOV900) in the US or the Sage Smart Oven Air Fryer XL (BOV905) in the UK and EU. Choose the SMEG COF01 if you want steam, or the De'Longhi Sfornatutto Chef for a simpler oven.
+> For most home cooks, the best countertop convection oven fits a 9 x 13 inch baking dish, such as the Breville Smart Oven Air Fryer Pro (BOV900) in the US or the Sage Smart Oven Air Fryer XL (BOV905) in the UK and EU. Choose the SMEG COF01 for steam, or the De'Longhi Sfornatutto Chef for a simpler oven.
 
 In a small kitchen, switching on a full-size built-in oven for one dish of *pasta al forno* can feel excessive. A countertop convection oven is the practical answer: a compact cavity with a fan, room for a baking dish or a tray of focaccia, and no installation work.
 

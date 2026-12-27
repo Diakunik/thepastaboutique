@@ -2,7 +2,7 @@
 title: "Best Japanese Chef's Knives: Gyuto Buying Guide"
 slug: /cutlery/best-japanese-chef-knives/
 title_tag: "Best Japanese Chef's Knife: 5 Gyuto Knives Compared"
-meta_description: "The best Japanese chef knives compared: MIYABI Birchwood SG2, Sakai Takayuki, Tojiro Classic F-808, Global G-2 and Yuzu, with official specs on steel, hardness and weight."
+meta_description: "Best Japanese chef knives compared: MIYABI Birchwood SG2, Sakai Takayuki, Tojiro F-808, Global G-2 and Yuzu, with official steel and hardness specs."
 primary_keyword: best japanese chef knife
 secondary_keywords: best gyuto knife, japanese chef knife, gyuto vs santoku
 language: en

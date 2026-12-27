@@ -41,6 +41,7 @@ ${routes
   .map(
     (route) => `  <url>
     <loc>${SITE}${route === "/" ? "/" : route}</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>`,
   )
   .join("\n")}

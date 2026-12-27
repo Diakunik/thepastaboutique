@@ -7,21 +7,24 @@ export function pageMetadata({
   path,
   image = "/images/web/hero-home.jpg",
   type = "website",
+  absoluteTitle = false,
 }: {
   title: string;
   description: string;
   path: string;
   image?: string;
   type?: "website" | "article";
+  absoluteTitle?: boolean;
 }): Metadata {
   const url = `${SITE_URL}${path === "/" ? "/" : path}`;
   const ogImage = image.startsWith("http") ? image : `${SITE_URL}${image}`;
+  const cleanTitle = title.replace(/\s*\|\s*The Pasta Boutique\s*$/g, "").trim();
   return {
-    title,
+    title: absoluteTitle ? { absolute: cleanTitle } : cleanTitle,
     description,
     alternates: { canonical: url },
     openGraph: {
-      title,
+      title: cleanTitle,
       description,
       url,
       siteName: SITE_NAME,
@@ -30,7 +33,7 @@ export function pageMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: cleanTitle,
       description,
       images: [ogImage],
     },

@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { marked } from "marked";
+import { AMAZON_REL, amazonAffiliateUrl } from "./affiliate";
 import { rewriteMarkdownLinks } from "./links";
 import { ARTICLES, type ArticleMeta } from "./site";
 
@@ -48,8 +49,12 @@ function fillPlaceholders(markdown: string) {
 function convertAffiliateButtons(markdown: string) {
   return markdown.replace(
     /\[([^\]]+)\]\(#\)\s*\[AFFILIATE_LINK:\s*([^\]]+)\]/g,
-    (_m, label: string, product: string) =>
-      `<p class="cta-row"><button type="button" class="btn btn-primary affiliate-btn" data-affiliate="${product.replace(/"/g, "&quot;")}" title="Retailer link coming soon">${label}</button></p>`,
+    (_m, label: string, product: string) => {
+      const href = amazonAffiliateUrl(product).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+      const isAmazon = href.includes("amazon.com");
+      const safeLabel = (isAmazon ? "Check Price on Amazon" : label).replace(/</g, "&lt;");
+      return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${href}" target="_blank" rel="${AMAZON_REL}">${safeLabel}<span class="affiliate-btn-arrow" aria-hidden="true">↗</span></a></p>`;
+    },
   );
 }
 
@@ -72,7 +77,7 @@ function enhanceHtml(html: string) {
   out = out.replace(/<table>/g, '<div class="table-wrap"><table>');
   out = out.replace(/<\/table>/g, "</table></div>");
   out = out.replace(
-    /<p><strong>([^<]+\?)<\/strong><\/p>\s*<blockquote>([\s\S]*?)<\/blockquote>/g,
+    /<p><strong>([\s\S]+?\?)<\/strong><\/p>\s*<blockquote>([\s\S]*?)<\/blockquote>/g,
     '<aside class="aeo-box"><p class="aeo-q">$1</p>$2</aside>',
   );
   out = out.replace(
@@ -84,7 +89,7 @@ function enhanceHtml(html: string) {
     '<h2$1 class="missed-cut">$2</h2>',
   );
   out = out.replace(/<a href="(\/[^"]*)"/g, '<a href="$1"');
-  out = out.replace(/<a href="(https?:[^"]*)"/g, '<a href="$1" rel="noopener noreferrer"');
+  out = out.replace(/<a href="(https?:[^"]*)"(?![^>]*\srel=)/g, '<a href="$1" rel="noopener noreferrer"');
   return out;
 }
 

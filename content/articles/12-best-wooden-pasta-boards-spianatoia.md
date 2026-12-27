@@ -2,7 +2,7 @@
 title: "Best Wooden Pasta Boards (Spianatoia) for Rolling Fresh Pasta"
 slug: /pasta-tools/best-wooden-pasta-boards-spianatoia/
 title_tag: "Best Wooden Pasta Board (Spianatoia) for Fresh Pasta"
-meta_description: "The best wooden pasta boards (spianatoia) for rolling fresh egg pasta, compared: Italian birch and poplar boards from Tagliapasta, plus large maple and teak boards."
+meta_description: "Best wooden pasta boards (spianatoia) for fresh egg pasta: Tagliapasta birch and poplar boards, plus large maple and teak boards."
 primary_keyword: best wooden pasta board
 secondary_keywords: wooden pasta board spianatoia, spianatoia, pasta board, pastry board
 language: en
@@ -21,7 +21,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **What is the best wooden pasta board (*spianatoia*)?**
 
-> The best wooden pasta board, or *spianatoia*, is a wide, flat wooden board with a stop bar that braces against the edge of the table. For rolling *sfoglia* with a *mattarello*, look for a board around 90 cm long, such as the Tagliapasta multilayer birch boards at 90 x 50 cm or 90 x 59 cm, both made in Italy. Large maple or teak boards also work for dough.
+> The best wooden pasta board, or spianatoia, is a wide wooden board with a stop bar. For rolling sfoglia with a mattarello, choose a board around 90 cm long, such as the Tagliapasta multilayer birch boards at 90 x 50 cm or 90 x 59 cm, both made in Italy.
 
 In Emilia-Romagna, fresh egg pasta is still rolled by hand on a wooden board with a long, thin rolling pin, the *mattarello*. The board is called a *spianatoia*, from *spianare*, to flatten or roll out. It is a simple object, but its size, surface and small wooden stop bar all shape how easily a ball of dough becomes a thin, even sheet of *sfoglia*.
 

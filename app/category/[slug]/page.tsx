@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageShell from "@/components/PageShell";
+import JsonLd from "@/components/JsonLd";
 import { loadArticle } from "@/lib/markdown";
+import { categoryBreadcrumb } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { ARTICLES, CATEGORIES, type CategorySlug, articlePath, articlesInCategory, categoryPath } from "@/lib/site";
 
@@ -16,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const category = CATEGORIES[slug as CategorySlug];
   if (!category) return {};
   return pageMetadata({
-    title: `${category.name} Buying Guides`,
+    title: category.slug === "care" ? "Care Guides" : `${category.name} Buying Guides`,
     description: category.description,
     path: categoryPath(category.slug),
     image: category.sketch,
@@ -34,6 +36,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
 
   return (
     <PageShell current={categoryPath(category.slug)} newsletter>
+      <JsonLd data={categoryBreadcrumb(category.slug)} />
       <div className="wrap">
         <div className="cat-banner">
           <img src={category.sketch} alt={category.sketchAlt} width={400} height={400} />

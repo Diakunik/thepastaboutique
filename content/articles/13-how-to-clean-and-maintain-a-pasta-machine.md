@@ -1,8 +1,8 @@
 ---
 title: "How to Clean and Maintain a Pasta Machine: Marcato, Imperia and KitchenAid"
 slug: /pasta-machines/how-to-clean-and-maintain-a-pasta-machine/
-title_tag: "How to Clean a Pasta Machine: Marcato, Imperia & KitchenAid"
-meta_description: "How to clean and maintain a pasta machine without water: drying and brushing dried dough, cleaning the cutter combs, lubricating the rollers and storing it dry, using the makers' own instructions."
+title_tag: "How to Clean a Pasta Machine: Marcato, Imperia, KitchenAid"
+meta_description: "How to clean a pasta machine without water: dry and brush dough, clean cutter combs, lubricate rollers and store Marcato, Imperia or KitchenAid dry."
 primary_keyword: how to clean a pasta machine
 secondary_keywords: how to clean pasta maker, pasta machine cleaning, clean Marcato Atlas 150, clean KitchenAid pasta attachment, pasta machine maintenance
 article_type: Care & maintenance guide
@@ -26,7 +26,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **How do you clean a pasta machine?**
 
-> Let the leftover dough dry on the machine, then brush it away with a soft brush or dry cloth. Do not wash a manual pasta roller or its cutters in water or put them in the dishwasher: Marcato, Imperia and KitchenAid all say so in their care instructions. Store the machine only when every part is dry, and lubricate it only as the maker describes.
+> Let leftover dough dry, then brush it away with a soft brush or dry cloth. Do not wash a manual pasta roller or its cutters in water or put them in the dishwasher: Marcato, Imperia and KitchenAid all say so. Store the machine only when every part is dry, and lubricate it only as the maker describes.
 
 A pasta machine looks like something you would rinse under the tap. It is not. The rollers of a manual machine such as the Marcato Atlas 150 or the Imperia iPasta La Classica turn on gears and axles hidden inside the side plates, and the KitchenAid roller and cutter attachments work the same way. Water that reaches those parts does not drain away easily, and the makers are clear about the consequences they want you to avoid.
 

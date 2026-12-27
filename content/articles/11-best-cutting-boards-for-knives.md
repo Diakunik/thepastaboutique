@@ -2,7 +2,7 @@
 title: "Best Cutting Boards for Knives: Wood, Hinoki and Soft Japanese Boards Compared"
 slug: /cutlery/best-cutting-boards-for-knives/
 title_tag: "Best Cutting Board for Knives: Wood, Hinoki & Hasegawa"
-meta_description: "The best cutting boards for knives, compared: end-grain walnut, maple butcher blocks, Japanese hinoki and Hasegawa soft boards, with official specs and care."
+meta_description: "Best cutting boards for knives: end-grain walnut, maple butcher blocks, Japanese hinoki and Hasegawa boards, with official specs and care."
 primary_keyword: best cutting board for knives
 secondary_keywords: best wooden cutting board, end grain cutting board, hinoki cutting board, Hasegawa cutting board
 language: en
@@ -21,7 +21,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **What is the best cutting board for knives?**
 
-> The best cutting board for knives is one with a surface that gives slightly under the edge: end-grain or edge-grain hardwood such as walnut or maple, Japanese hinoki cypress, or a soft synthetic board with a wood core such as the Hasegawa. Avoid glass, metal and hard woods such as bamboo, which Wüsthof lists among the surfaces to avoid with its knives.
+> The best cutting board for knives has a surface that gives under the edge: end-grain or edge-grain walnut or maple, Japanese hinoki, or a soft board such as the Hasegawa. Avoid glass, metal and hard woods such as bamboo, which Wüsthof lists among surfaces to avoid with its knives.
 
 A knife is only as sharp as the surface it lands on. You can buy a forged German chef's knife or a thin Japanese *gyuto*, keep it honed and wash it by hand, and still wear the edge down early if it spends its life striking glass, stone or another surface harder than the steel itself.
 

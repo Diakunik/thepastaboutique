@@ -21,7 +21,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **Ooni or Gozney: which pizza oven should you buy?**
 
-> Both reach 500 °C (950 °F), so the choice comes down to build. Choose the Ooni Koda 16 if you want a lighter oven, at 18.2 kg, with room for 16-inch pizzas. Choose the Gozney Arc if you prefer a thicker 20 mm stone, two-layer insulation and a thermometer in the box, accepting 14-inch pizzas and 21.5 kg. The Arc XL matches the Koda 16's 16-inch size.
+> Both reach 500 °C (950 °F), so the choice comes down to build. Choose the Ooni Koda 16 for a lighter oven at 18.2 kg and 16-inch pizzas. Choose the Gozney Arc for a 20 mm stone, two-layer insulation and an included thermometer, with 14-inch pizzas. The Arc XL matches the Koda 16's 16-inch size.
 
 Ooni and Gozney are the two names that come up most often when home cooks shop for an outdoor gas pizza oven. On paper, their headline numbers look almost identical. The Ooni Koda 16 and the Gozney Arc both reach 500 °C (950 °F), both run on gas, and both promise Neapolitan-style pizza in about 60 seconds.
 

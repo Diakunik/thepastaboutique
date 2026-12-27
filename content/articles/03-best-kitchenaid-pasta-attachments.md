@@ -1,7 +1,7 @@
 ---
 title: "Best KitchenAid Pasta Attachments: Roller, Spaghetti and Fettuccine Cutters Compared"
 slug: /pasta-machines/best-kitchenaid-pasta-attachments/
-title_tag: "Best KitchenAid Pasta Attachments: Roller & Cutters Compared"
+title_tag: "Best KitchenAid Pasta Attachments: Roller & Cutters"
 meta_description: "Compare the best KitchenAid pasta attachments: the 3-piece roller and cutter set, the 3-in-1, the pasta roller and the Gourmet Pasta Press."
 primary_keyword: best KitchenAid pasta attachments
 language: en
@@ -20,7 +20,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **What is the best KitchenAid pasta attachment?**
 
-> For most KitchenAid owners, the best pasta attachment is the 3-Piece Pasta Roller & Cutter Set (KSMPRA, or 5KSMPRA in the UK and EU): a stainless steel roller with 8 thickness settings plus spaghetti and *fettuccine* cutters. Choose the 3-in-1 Metal Pasta Attachment (KSM3MPA) to roll and cut without swapping parts, and the Gourmet Pasta Press (KSMPEXTA) for extruded shapes like *rigatoni* and *fusilli*.
+> For most KitchenAid owners, the best pasta attachment is the 3-Piece Pasta Roller & Cutter Set (KSMPRA / 5KSMPRA): a stainless steel roller with 8 settings plus spaghetti and fettuccine cutters. Choose the KSM3MPA to roll and cut without swapping parts, or the KSMPEXTA press for rigatoni and fusilli.
 
 If a KitchenAid stand mixer already sits on your counter, you are one attachment away from a hands-free pasta machine. The confusing part is the catalogue. KitchenAid sells four distinct pasta attachments with overlapping names, model codes that shift between the US and Europe, and two entirely different ways of turning dough into pasta.
 

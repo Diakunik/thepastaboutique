@@ -2,7 +2,7 @@
 title: "How to Care for and Season a Wooden Cutting Board or Pasta Board"
 slug: /cutlery/how-to-care-for-and-season-a-wooden-cutting-board/
 title_tag: "How to Care for and Season a Wooden Cutting Board"
-meta_description: "How to care for and season a wooden cutting board: daily cleaning without soaking, salt and lemon for odours, food-grade mineral oil and beeswax, fixing warps and rough grain, and caring for a spianatoia."
+meta_description: "How to care for a wooden cutting board: wash without soaking, use salt and lemon, oil with mineral oil and beeswax, and care for a spianatoia."
 primary_keyword: how to care for a wooden cutting board
 secondary_keywords: how to season a cutting board, cutting board oil, mineral oil for cutting board, how to clean a wooden cutting board, wooden pasta board care
 article_type: Care & maintenance guide
@@ -25,7 +25,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **How do you care for a wooden cutting board?**
 
-> Wash a wooden cutting board by hand with mild soap and warm water, never in the dishwasher, and never soak it. Dry it straight away and stand it on its edge. Oil it regularly with food-grade mineral oil, followed by a beeswax board cream if you like, and never with olive or vegetable oil. A wooden pasta board, or *spianatoia*, is cared for more lightly: little water, and oil only rarely.
+> Wash a wooden cutting board by hand with mild soap and warm water, never in the dishwasher, and never soak it. Dry it at once and stand it on its edge. Oil it with food-grade mineral oil and beeswax if you like, never olive oil. Care for a wooden spianatoia more lightly: little water, and oil only rarely.
 
 A good wooden board can last for decades, but wood moves with moisture. It swells when it absorbs water, shrinks as it dries, and warps or cracks when one side dries faster than the other. Almost every care rule from the makers comes back to that single fact.
 

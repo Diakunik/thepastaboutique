@@ -2,7 +2,7 @@
 title: "Best Home Pizza Ovens: Gas, Electric and Multi-Fuel Compared"
 slug: /cookware/best-home-pizza-ovens/
 title_tag: "Best Home Pizza Ovens: Gas, Electric & Multi-Fuel Picks"
-meta_description: "The best home pizza ovens compared: Ooni Koda, Ooni Volt, Gozney Arc and Roccbox, Breville Pizzaiolo and Ninja Woodfire, with official specs and clear verdicts."
+meta_description: "Best home pizza ovens compared: Ooni Koda, Ooni Volt, Gozney Arc and Roccbox, Breville Pizzaiolo and Ninja Woodfire, with official specs."
 primary_keyword: best home pizza oven
 secondary_keywords: best pizza oven, best outdoor pizza oven, best indoor pizza oven
 language: en

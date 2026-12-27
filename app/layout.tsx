@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s | The Pasta Boutique",
   },
   description:
-    "Independent buying guides and head-to-head comparisons for pasta machines, kitchen knives, pizza ovens and boards, built on official manufacturer specifications.",
+    "Independent buying guides for pasta machines, kitchen knives, pizza ovens and boards, built on official manufacturer specifications.",
   icons: {
     icon: [{ url: "/favicon_black_512.png", type: "image/png" }],
     apple: [{ url: "/favicon_black_512.png" }],

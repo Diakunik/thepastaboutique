@@ -2,7 +2,7 @@
 title: "How to Season and Clean a Home Pizza Oven and Its Pizza Stone"
 slug: /cookware/how-to-season-and-clean-a-home-pizza-oven/
 title_tag: "How to Season and Clean a Home Pizza Oven & Pizza Stone"
-meta_description: "How to season and clean a home pizza oven: first-fire curing, cleaning a cordierite pizza stone with heat instead of soap or water, flipping the stone, brushing, burner checks and outdoor storage."
+meta_description: "How to season and clean a home pizza oven: first-fire curing, cleaning a cordierite stone with heat, brushing, burner checks and outdoor storage."
 primary_keyword: how to clean a pizza oven
 secondary_keywords: how to clean a pizza stone, how to season a pizza oven, pizza stone cleaning, Ooni cleaning, Gozney cleaning
 article_type: Care & maintenance guide
@@ -25,7 +25,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **How do you clean a home pizza oven?**
 
-> Let the oven cool, then use heat to clean it. Run the oven at high temperature so burnt flour, cheese and grease on the stone turn to ash, and brush the ash away with a stiff brush once it has cooled. Never wash a cordierite pizza stone with soap or water, and never soak it. Flip the stone when it is cool so the underside burns clean on the next cook. Clean only the exterior with mild soap and water, and cover the oven when it is stored outside.
+> Let the oven cool, then clean it with heat: run it hot so residue on the stone turns to ash, then brush the ash away. Never wash a cordierite pizza stone with soap or water. Flip the stone when cool so the underside burns clean. Clean only the exterior with mild soap, and cover the oven outdoors.
 
 A home pizza oven works at temperatures a kitchen oven never reaches. The Ooni Koda and Gozney Arc reach 500 °C (950 °F), and at that heat, food residue on the stone carbonises. That is why the makers' cleaning advice relies on fire rather than water.
 

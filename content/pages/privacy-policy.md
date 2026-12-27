@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 slug: /privacy-policy/
-title_tag: "Privacy Policy | The Pasta Boutique"
+title_tag: "Privacy Policy"
 meta_description: "How The Pasta Boutique collects, uses and protects personal data, including analytics, contact form messages and affiliate links."
 language: en
 status: DRAFT template for Nicola's review. Not published.

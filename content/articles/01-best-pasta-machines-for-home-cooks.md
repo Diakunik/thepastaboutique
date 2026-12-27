@@ -1,7 +1,7 @@
 ---
 title: "Best Pasta Machines for Home Cooks: Manual, Electric and Stand-Mixer Attachments"
 slug: /pasta-machines/best-pasta-machines-for-home-cooks/
-title_tag: "Best Pasta Machines for Home Cooks: Manual, Electric & More"
+title_tag: "Best Pasta Machines for Home Cooks: Manual vs Electric"
 meta_description: "The best pasta machines for home cooks, compared: manual rollers, electric extruders and stand-mixer attachments, with clear specs and verdicts."
 primary_keyword: best pasta machines for home cooks
 language: en

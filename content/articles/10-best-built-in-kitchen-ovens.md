@@ -1,8 +1,8 @@
 ---
 title: "Best Built-In Kitchen Ovens for Home Bakers: 60 cm Bosch and SMEG Compared"
 slug: /cookware/best-built-in-kitchen-ovens/
-title_tag: "Best Built-In Oven for Baking: Bosch Serie 8, Serie 6 & SMEG"
-meta_description: "The best built-in ovens for baking, compared: Bosch Serie 8 and Serie 6, SMEG Classic and Victoria 60 cm ovens, with official specs, steam, pizza heat and cleaning."
+title_tag: "Best Built-In Oven for Baking: Bosch Serie 8 & SMEG"
+meta_description: "Best built-in ovens for baking: Bosch Serie 8 and Serie 6, SMEG Classic and Victoria 60 cm ovens, with official specs, steam and cleaning."
 primary_keyword: best built in oven
 secondary_keywords: best electric wall oven for baking, best built-in oven for baking, 60 cm built-in oven
 language: en
@@ -21,7 +21,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **What is the best built-in oven for baking?**
 
-> For most home bakers in the UK and Europe, the best built-in oven is a 60 cm model with strong fan cooking, a pizza setting and pyrolytic cleaning. The Bosch Serie 8 (HBG7764B1) offers 4D Hotair and reaches 300 °C; the SMEG Classic pyrolytic oven (SOP6302TX) reaches 280 °C and adds a Pizza function. The Bosch Serie 6 (HBG578EB7) is the mid-range choice.
+> For most home bakers in the UK and Europe, the best built-in oven is a 60 cm model with fan cooking, a pizza setting and pyrolytic cleaning. The Bosch Serie 8 (HBG7764B1) offers 4D Hotair and 300 °C; the SMEG Classic SOP6302TX reaches 280 °C. The Bosch Serie 6 (HBG578EB7) is the mid-range choice.
 
 A built-in oven is a long-term purchase: fitted into the kitchen furniture and usually kept for many years. For anyone who bakes bread, focaccia, pizza or *lasagne al forno*, the details that matter are how evenly the heat spreads, how hot the oven can go, whether it offers steam, and how it cleans itself.
 
