@@ -1,7 +1,7 @@
 ---
 title: "Affiliate Disclosure"
 slug: /affiliate-disclosure/
-title_tag: "Affiliate Disclosure | The Pasta Boutique"
+title_tag: "Affiliate Disclosure"
 meta_description: "How affiliate links on The Pasta Boutique work, which programmes we take part in, and why commissions never change our recommendations or your price."
 language: en
 status: DRAFT for Nicola's review. Not published. Update the list of programmes once accounts are approved.

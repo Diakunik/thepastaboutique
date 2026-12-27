@@ -2,7 +2,7 @@
 title: "How to Sharpen and Care for Japanese Kitchen Knives"
 slug: /cutlery/how-to-sharpen-and-care-for-japanese-kitchen-knives/
 title_tag: "How to Sharpen and Care for Japanese Kitchen Knives"
-meta_description: "How to sharpen and care for Japanese kitchen knives: carbon vs stainless steel, patina vs rust, whetstone grits, sharpening angles, honing, and the boards and storage that protect a thin, hard edge."
+meta_description: "How to sharpen Japanese kitchen knives: carbon vs stainless, whetstone grits, angles, honing, and the boards and storage that protect the edge."
 primary_keyword: how to sharpen Japanese knives
 secondary_keywords: how to care for Japanese knives, Japanese knife whetstone, Japanese knife sharpening angle, carbon steel knife rust, Japanese knife care
 article_type: Care & maintenance guide
@@ -26,7 +26,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **How do you sharpen and care for a Japanese kitchen knife?**
 
-> Wash a Japanese knife by hand straight after use and dry it immediately; never put it in the dishwasher or leave it wet. Cut on a wooden, plastic or rubber board, never on glass, stone or steel. Sharpen it on whetstones, working from coarser to finer grits, at the angle the maker publishes for that knife, often around 10° to 16° per side. Store it in a block, on a magnetic strip or in a sheath.
+> Wash a Japanese knife by hand after use and dry it immediately; never put it in the dishwasher. Cut on wood, plastic or rubber, never glass, stone or steel. Sharpen on whetstones from coarse to fine grits at the maker's angle, often 10° to 16° per side. Store it in a block, on a magnetic strip or in a sheath.
 
 Japanese kitchen knives are built around a thin, hard edge. In our guide to the [best Japanese chef's knives](/cutlery/best-japanese-chef-knives/) (planned), the published hardness figures run from 56-58 HRC on the Global G-2 to 63 HRC on the MIYABI Birchwood SG2. That hardness helps an edge stay sharp, but it also makes the edge less forgiving of twisting, hard surfaces and rough handling.
 

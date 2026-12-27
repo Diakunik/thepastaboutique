@@ -3,7 +3,7 @@ title: "Comparisons: Head-to-Head Guides for Pasta Machines, Knives, Ovens and B
 slug: /comparisons/
 page_type: WordPress Page (not a category)
 title_tag: "Comparisons: Pasta Machines, Knives & Pizza Ovens"
-meta_description: "Head-to-head comparisons of pasta machines, chef's knives, pizza ovens and boards, built on official manufacturer specs, with a clear verdict on which to buy."
+meta_description: "Head-to-head comparisons of pasta machines, chef's knives, pizza ovens and boards, with a clear verdict on which to buy."
 language: en
 status: DRAFT for Nicola's review. Not published.
 placeholders: none (links marked "planned" point to comparisons not written yet; publish them without a link until they exist)

@@ -2,7 +2,7 @@
 title: "German vs French vs Japanese Chef's Knives: ZWILLING Pro vs Wüsthof Classic and Beyond"
 slug: /cutlery/german-vs-french-vs-japanese-chef-knives/
 title_tag: "German vs French vs Japanese Chef's Knives Compared"
-meta_description: "German vs French vs Japanese chef's knives compared on official specs: ZWILLING Pro vs Wüsthof Classic, Opinel Parallèle and Intempora, K Sabatier, Lion Sabatier and a gyuto."
+meta_description: "German vs French vs Japanese chef's knives: ZWILLING Pro vs Wüsthof Classic, Opinel, Sabatier and a gyuto, compared on official specs."
 primary_keyword: german vs french vs japanese chef knife
 secondary_keywords: zwilling pro vs wusthof classic, french chef knife, german chef knife
 language: en
@@ -21,7 +21,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **What is the difference between German, French and Japanese chef's knives?**
 
-> German chef's knives such as the ZWILLING Pro and Wüsthof Classic are forged, bolstered and rated around 55-58 HRC, with a curved front edge for rocking. French knives range from the light Opinel Parallèle, at 5.1 oz, to Sabatier blades forged in Thiers. Japanese gyuto knives use harder steels, up to 63 HRC on the MIYABI Birchwood SG2, and thinner edges.
+> German chef's knives such as the ZWILLING Pro and Wüsthof Classic are forged, bolstered and rated around 55-58 HRC. French knives range from the light Opinel Parallèle to Sabatier blades forged in Thiers. Japanese gyuto knives use harder steels, up to 63 HRC on the MIYABI Birchwood SG2.
 
 Anyone shopping for a chef's knife soon runs into three traditions: the forged German knives from Solingen, the French knives from Opinel and from Thiers, and the Japanese gyuto. General reputation says little about how they differ. The makers' own specifications say much more.
 

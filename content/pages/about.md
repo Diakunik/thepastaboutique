@@ -1,8 +1,8 @@
 ---
 title: "About The Pasta Boutique"
 slug: /about/
-title_tag: "About The Pasta Boutique | Italian Pasta Craft & Kitchenware"
-meta_description: "The Pasta Boutique is an English-language editorial guide to Italian pasta: machines, handmade tools, cookware, flours, gifts and kitchen knives for home cooks."
+title_tag: "About The Pasta Boutique"
+meta_description: "Independent English-language guides to pasta machines, knives, pizza ovens, boards and care, built on official manufacturer specifications."
 language: en
 status: DRAFT for Nicola's review. Not published.
 placeholders: [EDITOR_NAME] (optional, only if Nicola wants a named editor/byline)
@@ -20,14 +20,13 @@ We write about Italian pasta craft in practical terms: how fresh *sfoglia* is ro
 
 ## What we cover
 
-Our guides are organised into six sections:
+Our guides are organised into five live sections:
 
-- **[Pasta Machines](/pasta-machines/)**: manual rollers, electric extruders and stand-mixer attachments, with buying guides and head-to-head comparisons.
-- **[Pasta Tools](/pasta-tools/)**: rolling pins (*mattarelli*), boards, ravioli moulds, cutters, drying racks and bronze dies.
-- **[Cookware](/cookware/)**: pasta pots, stockpots, pans and Dutch ovens built to last.
-- **[Ingredients](/ingredients/)**: 00 flour and semolina, bronze-die dried pasta, and the pantry staples of Italian pasta cooking.
-- **[Gifts](/gifts/)**: pasta-making sets and gourmet Italian gift boxes worth giving.
-- **[Cutlery & Knives](/cutlery/)**: chef's knives, bread knives, paring knives and the *mezzaluna* for herbs, chosen for Italian cooking and pasta prep.
+- **[Pasta Machines](/category/pasta/)**: manual rollers, electric extruders and stand-mixer attachments, with buying guides and head-to-head comparisons.
+- **[Cutlery & Knives](/category/knives/)**: chef's knives, bread knives and the *mezzaluna* for herbs, chosen for Italian cooking and pasta prep.
+- **[Pizza & Home Ovens](/category/ovens/)**: pizza ovens, countertop ovens and built-in ovens, compared on official manufacturer specifications.
+- **[Boards & Pasta Tools](/category/boards/)**: cutting boards and wooden pasta boards (*spianatoia*) for rolling fresh pasta.
+- **[Care Guides](/category/care/)**: practical care guides for pasta machines, knives, boards and pizza ovens, checked against the makers' own manuals.
 
 ## How we work
 
@@ -43,4 +42,4 @@ Details are in our [Affiliate Disclosure](/affiliate-disclosure/).
 
 ## Who is behind the site
 
-The Pasta Boutique is edited by [EDITOR_NAME]. If you have a question, a correction or a brand enquiry, we are glad to hear from you on our [Contact](/contact/) page.
+The Pasta Boutique is edited by Nicola Consoli. If you have a question, a correction or a brand enquiry, we are glad to hear from you on our [Contact](/contact/) page.

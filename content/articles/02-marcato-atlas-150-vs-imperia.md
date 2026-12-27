@@ -20,7 +20,7 @@ status: DRAFT for Nicola's review. Not published.
 
 **Marcato Atlas 150 or Imperia: which pasta machine should you buy?**
 
-> Choose the Marcato Atlas 150 Classic for finer thickness control: ten settings, from about 4.8 mm to 0.5 mm, and a wide range of optional cutters. Choose the Imperia iPasta La Classica (SP-150) if six settings are enough for the pasta you make. Both are made in Italy, roll 150 mm sheets and include a double cutter with 6.5 mm *fettuccine*.
+> Choose the Marcato Atlas 150 Classic for finer control: ten settings from about 4.8 mm to 0.5 mm and optional cutters. Choose the Imperia iPasta La Classica (SP-150) if six settings are enough. Both are made in Italy, roll 150 mm sheets and include a 6.5 mm fettuccine cutter.
 
 Most home cooks shopping for an Italian hand-crank roller end up torn between the Marcato Atlas 150 and the Imperia SP-150. Across the counter, they look like two versions of the same tool: a chrome body, a table clamp, a crank and a pair of smooth rollers.
 

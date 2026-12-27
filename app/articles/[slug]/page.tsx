@@ -5,6 +5,14 @@ import Prose from "@/components/Prose";
 import JsonLd from "@/components/JsonLd";
 import { loadArticle } from "@/lib/markdown";
 import { pageMetadata } from "@/lib/seo";
+import {
+  AUTHOR_NAME,
+  DATE_MODIFIED,
+  DATE_PUBLISHED,
+  LOGO_URL,
+  articleBreadcrumb,
+  itemListJsonLd,
+} from "@/lib/schema";
 import { ARTICLES, CATEGORIES, SITE_NAME, SITE_URL, articlePath, categoryPath } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -21,6 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     path: articlePath(slug),
     image: loaded.meta.image,
     type: "article",
+    absoluteTitle: true,
   });
 }
 
@@ -31,6 +40,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const { meta, doc } = loaded;
   const category = CATEGORIES[meta.category];
   const url = `${SITE_URL}${articlePath(slug)}`;
+  const itemList = itemListJsonLd(slug, doc.title);
 
   return (
     <PageShell current={categoryPath(meta.category)}>
@@ -42,10 +52,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           description: doc.description,
           image: `${SITE_URL}${meta.image}`,
           mainEntityOfPage: url,
-          author: { "@type": "Organization", name: SITE_NAME },
-          publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+          datePublished: DATE_PUBLISHED,
+          dateModified: DATE_MODIFIED,
+          author: { "@type": "Person", name: AUTHOR_NAME, url: `${SITE_URL}/about/` },
+          publisher: {
+            "@type": "Organization",
+            name: SITE_NAME,
+            url: SITE_URL,
+            logo: { "@type": "ImageObject", url: LOGO_URL },
+          },
         }}
       />
+      <JsonLd data={articleBreadcrumb(meta, doc.title)} />
+      {itemList ? <JsonLd data={itemList} /> : null}
       {doc.faqs.length > 0 ? (
         <JsonLd
           data={{
@@ -66,6 +85,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <span className="eyebrow">{category.name}</span>
               <h1>{doc.title}</h1>
               <p className="page-lead">{doc.description}</p>
+              <p className="article-byline">
+                By <Link href="/about/">{AUTHOR_NAME}</Link>
+                {" · "}
+                Updated <time dateTime={DATE_MODIFIED}>27 December 2026</time>
+                {" · "}
+                <Link href="/editorial-standards/">Editorial Standards</Link>
+              </p>
               <p className="article-kicker">Official manufacturer specifications · Editorial guide</p>
             </div>
             <div>

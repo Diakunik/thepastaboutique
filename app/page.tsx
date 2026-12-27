@@ -3,15 +3,17 @@ import Newsletter from "@/components/Newsletter";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
+import { organizationJsonLd } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { SITE_NAME, SITE_URL, articlesInCategory } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "The Pasta Boutique: Independent Buying Guides for Pasta, Cutlery and Home Ovens",
   description:
-    "Independent buying guides and head-to-head comparisons for pasta machines, kitchen knives, pizza ovens and boards, built on official manufacturer specifications.",
+    "Independent buying guides for pasta machines, kitchen knives, pizza ovens and boards, built on official manufacturer specifications.",
   path: "/",
   image: "/images/web/hero-home.jpg",
+  absoluteTitle: true,
 });
 
 export default function HomePage() {
@@ -33,6 +35,7 @@ export default function HomePage() {
           publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
         }}
       />
+      <JsonLd data={organizationJsonLd()} />
       <Header current="/" />
       <main>
         <section className="hero" aria-labelledby="hero-title">

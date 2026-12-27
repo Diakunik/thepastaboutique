@@ -1,8 +1,8 @@
 ---
 title: "Cookie Policy"
 slug: /cookie-policy/
-title_tag: "Cookie Policy | The Pasta Boutique"
-meta_description: "Which cookies The Pasta Boutique uses, including essential, analytics and affiliate tracking cookies from Amazon Associates and Awin, and how to manage them."
+title_tag: "Cookie Policy"
+meta_description: "Which cookies The Pasta Boutique uses, including essential, analytics and Amazon Associates affiliate cookies, and how to manage them."
 language: en
 status: DRAFT template for Nicola's review. Not published.
 placeholders: [CONTACT_EMAIL]
