@@ -247,7 +247,7 @@ As a starting point, Marcato's manual gives a basic recipe for five people: 250 
 
 ## The Kit Around the Machine
 
-A few modest tools make pasta day smoother: a drying rack for hanging cut ribbons, a fluted wheel or knife for trimming sheets by hand, and a bench scraper to lift dough and clear the board. See our guide to [pasta drying racks and cutting tools](/pasta-tools/) (planned). A wide, deep pot matters just as much: [pots for cooking fresh pasta](/cookware/) (planned). And if you are shopping for someone else, see our [pasta-making gifts](/gifts/) (planned).
+A few modest tools make pasta day smoother: a [drying rack](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fpasta-dryers%2F65-beech-wood-pasta-drying-rack-with-double-foldable-shelves.html) for hanging cut ribbons, a [fluted wheel](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fsteel%2F175-rolling-cutter-with-single-stainless-steel-serrated-blade.html) or knife for trimming sheets by hand, and a [bench scraper](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fscrapers%2F335-beech-wood-spatula-for-pasta-cutting-board.html) to lift dough and clear the board. See our guide to [pasta drying racks and cutting tools](/pasta-tools/) (planned). A wide, deep pot matters just as much: [pots for cooking fresh pasta](/cookware/) (planned). And if you are shopping for someone else, see our [pasta-making gifts](/gifts/) (planned).
 
 ## Final Verdict: Which Pasta Machine Should You Buy?
 
@@ -266,11 +266,11 @@ It depends on the pasta. A manual roller gives you fine control over sheet thick
 
 ### Do I need a pasta machine to make fresh pasta?
 
-No. A long wooden rolling pin, the Italian *mattarello*, makes superb *sfoglia*. A machine is simply faster and delivers more even thickness across the sheet, which helps most when you are making filled pasta.
+No. A [long wooden rolling pin](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Flong-rolling-pins-longer-than-80cm%2F7-professional-rolling-pin-in-beech-tree-wood-for-fresh-homemade-pasta-100-cm.html), the Italian *mattarello*, makes superb *sfoglia*. A machine is simply faster and delivers more even thickness across the sheet, which helps most when you are making filled pasta.
 
 ### Can I make ravioli with a pasta machine?
 
-Yes. Any manual roller or stand-mixer roller attachment will produce the sheets. You place the filling, fold and seal by hand, or use a ravioli mould or stamp.
+Yes. Any manual roller or stand-mixer roller attachment will produce the sheets. You place the filling, fold and seal by hand, or use a [ravioli mould or stamp](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fravioli-molds%2F189-ravioli-mold-for-making-24-square-ravioli-of-47x47-mm-with-square-filling-pocket.html).
 
 ### Can you put a pasta machine in the dishwasher?
 

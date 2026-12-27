@@ -23,7 +23,7 @@ status: DRAFT for Nicola's review. Not published.
 
 > The best wooden pasta board, or spianatoia, is a wide wooden board with a stop bar. For rolling sfoglia with a mattarello, choose a board around 90 cm long, such as the Tagliapasta multilayer birch boards at 90 x 50 cm or 90 x 59 cm, both made in Italy.
 
-In Emilia-Romagna, fresh egg pasta is still rolled by hand on a wooden board with a long, thin rolling pin, the *mattarello*. The board is called a *spianatoia*, from *spianare*, to flatten or roll out. It is a simple object, but its size, surface and small wooden stop bar all shape how easily a ball of dough becomes a thin, even sheet of *sfoglia*.
+In Emilia-Romagna, fresh egg pasta is still rolled by hand on a wooden board with a [long, thin rolling pin](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Flong-rolling-pins-longer-than-80cm%2F7-professional-rolling-pin-in-beech-tree-wood-for-fresh-homemade-pasta-100-cm.html), the *mattarello*. The board is called a *spianatoia*, from *spianare*, to flatten or roll out. It is a simple object, but its size, surface and small wooden stop bar all shape how easily a ball of dough becomes a thin, even sheet of *sfoglia*.
 
 What follows looks at five boards suited to homemade pasta: three Italian boards from Tagliapasta, two in multilayer birch and one in poplar, plus two large wooden boards from American makers, the John Boos maple pastry prep board and the Sonder Los Angeles Highland XL teak board. Every figure comes from the makers' own product pages. This is an editorial buying guide based on those specifications, not a hands-on test, and a detail a maker does not publish is simply left out.
 
@@ -51,7 +51,7 @@ A traditional *spianatoia* has a wooden strip along one edge, the stop bar, whic
 
 ### Size: room for the *mattarello*
 
-Rolling *sfoglia* by hand means turning and stretching a sheet that grows wider with every pass. A long *mattarello* needs a board long enough to let it travel, and wide enough for the sheet to open out. Tagliapasta's range runs from a small 50 x 30 cm birch board up to professional poplar boards of 120 x 60 cm, 130 x 65 cm and 140 x 70 cm. For most home kitchens, a board around 90 cm long is a practical middle ground.
+Rolling *sfoglia* by hand means turning and stretching a sheet that grows wider with every pass. A long *mattarello* needs a board long enough to let it travel, and wide enough for the sheet to open out. Tagliapasta's range runs from a small [50 x 30 cm birch board](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fbirch-wood-boards%2F284-cheap-multilayer-birch-wood-pastry-board-dimensions-50x30cm.html) up to professional poplar boards of 120 x 60 cm, 130 x 65 cm and 140 x 70 cm. For most home kitchens, a board around 90 cm long is a practical middle ground.
 
 ## Best Classic Spianatoia: Tagliapasta Multilayer Birch Wood Pastry Board, 90 x 50 cm
 
@@ -120,7 +120,7 @@ If you want more width for a large sheet of *sfoglia*, Tagliapasta's 90 x 59 cm 
 
 Tagliapasta's poplar boards are thicker than its multilayer birch boards. The 70 x 50 cm poplar board is 2 cm thick, and the maker describes it as perfect for rolling out dough with a rolling pin and for preparing fresh homemade egg pasta. Its wooden stop bar covers the entire board length.
 
-A larger 80 x 50 x 2 cm poplar board is also listed as available.
+A larger [80 x 50 x 2 cm poplar board](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fpoplar-wood-boards%2F392-poplar-wood-pastry-board-dimensions-80x50x2-cm.html) is also listed as available.
 
 **Specifications**
 
@@ -222,7 +222,7 @@ Finished boards such as the John Boos pastry board, which has an oil finish, and
 
 ## Cleaning a Spianatoia
 
-- **Scrape first.** After rolling and cutting, lift dried scraps of dough and flour with a scraper. Tagliapasta sells a beech wood scraper for cleaning the pasta board, which it says protects the board from accidental damage during cleaning.
+- **Scrape first.** After rolling and cutting, lift dried scraps of dough and flour with a scraper. Tagliapasta sells a [beech wood scraper](https://www.awin1.com/cread.php?awinmid=93695&awinaffid=3201822&ued=https%3A%2F%2Fwww.tagliapasta.com%2Fen%2Fscrapers%2F335-beech-wood-spatula-for-pasta-cutting-board.html) for cleaning the pasta board, which it says protects the board from accidental damage during cleaning.
 - **Use little water.** Tagliapasta warns that wood is porous and may absorb contaminants from detergents, and advises cleaning with a little water and some bicarbonate.
 - **Dry vertically.** Stand the board upright to dry, away from heat sources, to avoid warping or damage.
 - **Let it breathe.** Tagliapasta advises against storing the board in its plastic packaging, and suggests a cotton or non-woven fabric cover instead, in a dry place.

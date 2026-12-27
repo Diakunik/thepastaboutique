@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { marked } from "marked";
-import { AMAZON_REL, amazonAffiliateUrl } from "./affiliate";
+import { AMAZON_REL, AWIN_REL, amazonAffiliateUrl, tagliapastaAffiliateUrl } from "./affiliate";
 import { rewriteMarkdownLinks } from "./links";
 import { ARTICLES, type ArticleMeta } from "./site";
 
@@ -50,6 +50,11 @@ function convertAffiliateButtons(markdown: string) {
   return markdown.replace(
     /\[([^\]]+)\]\(#\)\s*\[AFFILIATE_LINK:\s*([^\]]+)\]/g,
     (_m, label: string, product: string) => {
+      const tagliapastaHref = tagliapastaAffiliateUrl(product);
+      if (tagliapastaHref) {
+        const href = tagliapastaHref.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+        return `<p class="cta-row"><a class="btn btn-primary affiliate-btn" href="${href}" target="_blank" rel="${AWIN_REL}">Check Price on Tagliapasta<span class="affiliate-btn-arrow" aria-hidden="true">↗</span></a></p>`;
+      }
       const href = amazonAffiliateUrl(product).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
       const isAmazon = href.includes("amazon.com");
       const safeLabel = (isAmazon ? "Check Price on Amazon" : label).replace(/</g, "&lt;");
@@ -67,7 +72,12 @@ function extractFaqs(markdown: string): FaqItem[] {
   for (const part of parts) {
     const [questionLine, ...rest] = part.split("\n");
     const answer = rest.join(" ").replace(/\s+/g, " ").trim();
-    if (questionLine && answer) items.push({ question: questionLine.trim(), answer });
+    if (questionLine && answer) {
+      items.push({
+        question: questionLine.trim(),
+        answer: answer.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"),
+      });
+    }
   }
   return items;
 }
@@ -89,6 +99,10 @@ function enhanceHtml(html: string) {
     '<h2$1 class="missed-cut">$2</h2>',
   );
   out = out.replace(/<a href="(\/[^"]*)"/g, '<a href="$1"');
+  out = out.replace(
+    /<a href="(https:\/\/www\.awin1\.com\/cread\.php\?[^"]*)">/g,
+    `<a href="$1" target="_blank" rel="${AWIN_REL}">`,
+  );
   out = out.replace(/<a href="(https?:[^"]*)"(?![^>]*\srel=)/g, '<a href="$1" rel="noopener noreferrer"');
   return out;
 }

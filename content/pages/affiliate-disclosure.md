@@ -28,7 +28,7 @@ This applies to links to Amazon stores in the United States, the United Kingdom 
 
 ## Other affiliate partnerships
 
-We may also take part in affiliate programmes run by retailers and brands through affiliate networks such as Awin, including programmes for Italian pasta tools, gourmet pasta and food gifts, and cookware. When you buy through these links, the retailer may pay us a commission.
+The Pasta Boutique also participates in the **Awin** affiliate network, including our approved direct merchant partner **Tagliapasta**. When you buy through these links, the retailer may pay us a commission.
 
 Depending on the programme, a purchase may be credited to us if it is made within a set period after you click a link (the "cookie" period).
 
