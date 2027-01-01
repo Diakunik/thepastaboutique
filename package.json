@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/write-sitemap.mjs && next build && node scripts/write-redirects.mjs",
+    "build": "node scripts/write-sitemap.mjs && next build && node scripts/write-redirects.mjs && node scripts/inject-cloudflare-analytics.mjs",
     "start": "npx --yes serve out",
     "lint": "next lint"
   },

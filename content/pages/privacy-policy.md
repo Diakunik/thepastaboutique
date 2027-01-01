@@ -30,6 +30,8 @@ For any question about this policy or your personal data, contact us at [CONTACT
 
 **Data collected automatically.** When you visit the site, our hosting provider and, if enabled, our analytics tool may collect technical information such as your IP address (which may be shortened or anonymised), browser and device type, pages visited, referring page, and the date and time of your visit.
 
+This site uses [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/), a privacy-first, cookie-free analytics service that does not track individual visitors.
+
 **Cookies and similar technologies.** The site may use cookies, including cookies set by affiliate partners when you click an affiliate link. These are described in our [Cookie Policy](/cookie-policy/).
 
 **Affiliate links.** If you click an affiliate link, you leave our site and go to a retailer's website, such as Amazon or a brand's online shop. That retailer, and the affiliate network involved, may collect data about your visit and purchase under their own privacy policies. We may receive aggregated reports, such as the number of clicks and qualifying purchases, but not your payment details.
